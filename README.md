@@ -1,8 +1,8 @@
 ﻿# UnicornEngineScene
 
-UnicornEngine 测试场景资产仓库，采用 **“单场景独立分支 + master 全量汇总分支”** 结构管理：
+UnicornEngine 测试场景资产仓库，采用 **“单场景独立分支 + main 全量汇总分支”** 结构管理：
 
-- **master 分支**：汇总包含全部测试场景，主引擎仓库默认以 Git Submodule 挂载至 Content/Scenes/。
+- **main 分支**：汇总包含全部测试场景，主引擎仓库默认以 Git Submodule 挂载至 Content/Scenes/。
 - **场景独立分支**（例如 sponza）：仅包含对应单个场景的 .uscene 场景文件与原始模型贴图，便于按需轻量拉取。
 
 ## 目录规范
