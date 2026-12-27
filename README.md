@@ -22,3 +22,4 @@ UnicornEngine 测试场景资产仓库，采用 **“单场景独立分支 + mai
 | 场景名 | 独立分支 | 说明 |
 | :--- | :--- | :--- |
 | Sponza | sponza | Khronos PBR Sponza 经典测试场景（含默认光源、大气云、粒子、公告牌、贴花、半透明、骨骼守卫与蕨类植被） |
+| CornellBox | cornell-box | McGuire Archive Cornell Box 经典 GI/颜色溢出/软阴影测试场景（含 Original/Mirror/Sphere/Water 等变体） |
