@@ -7,3 +7,10 @@ Cache/
 .DS_Store
 Thumbs.db
 *.swp
+
+# Large benchmark scenes (hosted externally on Baidu Netdisk)
+SanMiguel/
+Bistro/
+ZeroDay/
+IntelSponza/
+_tmp_dl/

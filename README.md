@@ -23,3 +23,16 @@ UnicornEngine 测试场景资产仓库，采用 **“单场景独立分支 + mai
 | :--- | :--- | :--- |
 | Sponza | sponza | Khronos PBR Sponza 经典测试场景（含默认光源、大气云、粒子、公告牌、贴花、半透明、骨骼守卫与蕨类植被） |
 | CornellBox | cornell-box | McGuire Archive Cornell Box 经典 GI/颜色溢出/软阴影测试场景（含 Original/Mirror/Sphere/Water 等变体） |
+
+## 超大型测试场景（百度网盘托管）
+
+以下超大型场景由于体积较大（数百 MB 至数 GB）或包含超出 GitHub 单文件 **100 MB** 限制的资产文件，**不新建 Git 分支、不纳入仓库版本控制**（已在 `.gitignore` 中忽略），统一通过百度网盘分发：
+
+| 场景名 | 目录 | 来源 | 说明 | 百度网盘 |
+| :--- | :--- | :--- | :--- | :--- |
+| San Miguel | `SanMiguel/` | McGuire Archive | 约 1000 万三角形开放式庭院场景，适合测试几何管线与 Alpha-Test 植被 | *（待补充链接）* |
+| Lumberyard Bistro (Exterior / Interior) | `Bistro/` | McGuire Archive / NVIDIA ORCA | 室外与室内双场景（约 386 万三角形），适合测试多光源、PBR 与反射 | *（待补充链接）* |
+| Zero-Day | `ZeroDay/` | NVIDIA ORCA (Beeple) | 暗光 + 霓虹灯高自发光场景，适合测试时域降噪稳定性与体积雾 | *（待补充链接）* |
+| Intel Sponza | `IntelSponza/` | Intel Graphics Research | 现代 4K PBR 重制版 Sponza（含窗帘/常春藤/蜡烛/树木扩展包，可选） | *（待补充链接）* |
+
+> **使用方式**：从百度网盘下载对应压缩包后，解压至 `Content/Scenes/<SceneName>/` 目录，随后即可通过 `StartUnicornEditor.bat --scene Content\Scenes\<SceneName>\<SceneName>.uscene` 打开。
