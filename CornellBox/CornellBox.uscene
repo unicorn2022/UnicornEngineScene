@@ -3,11 +3,15 @@
   "Name": "CornellBox",
   "ModelRelativePath": "Assets/CornellBox-Original.obj",
   "RequestedInstances": 1,
-  "RequestedLights": 16,
+  "RequestedLights": 0,
   "PointLightIntensityScale": 1,
-  "bEnablePointLights": true,
+  "bEnablePointLights": false,
   "Camera": {
-    "Position": [-198.021, -114.338, 207.607],
+    "Position": [
+      -198.021,
+      -114.338,
+      207.607
+    ],
     "YawDeg": 29.4759,
     "PitchDeg": -25.1429,
     "FovDeg": 52,
@@ -16,7 +20,11 @@
     "MoveSpeed": 150
   },
   "DefaultCamera": {
-    "Position": [-198.021, -114.338, 207.607],
+    "Position": [
+      -198.021,
+      -114.338,
+      207.607
+    ],
     "YawDeg": 29.4759,
     "PitchDeg": -25.1429,
     "FovDeg": 52,
@@ -33,12 +41,28 @@
       "bEnabled": true,
       "bRemovable": false,
       "Transform": {
-        "Position": [-198.021, -114.338, 207.607],
-        "Rotation": [-25.1429, 29.4759, 0],
-        "Scale": [1, 1, 1]
+        "Position": [
+          -198.021,
+          -114.338,
+          207.607
+        ],
+        "Rotation": [
+          -25.1429,
+          29.4759,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
       },
       "Payload": {
-        "LightColor": [1, 0.96, 0.88],
+        "LightColor": [
+          1,
+          0.96,
+          0.88
+        ],
         "LightIntensity": 5.2,
         "LightRadius": 450,
         "bCastShadow": false,
@@ -47,38 +71,81 @@
         "CloudDensity": 0.85,
         "WindSpeed": 1,
         "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
+        "ParticleSpawnExtent": [
+          500,
+          700,
+          340
+        ],
+        "ParticleColorA": [
+          1,
+          0.55,
+          0.16
+        ],
+        "ParticleColorB": [
+          0.82,
+          0.9,
+          1
+        ],
         "ParticleCount": 1024,
         "ParticleEmission": 1.8,
         "ParticleSizeScale": 1,
         "ParticleSimSpeed": 1,
         "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
+        "BillboardColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
+        "BillboardSize": [
+          64,
+          64
+        ],
         "BillboardStyle": 1,
         "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
+        "DecalHalfExtents": [
+          120,
+          120,
+          60
+        ],
+        "DecalColor": [
+          0.95,
+          0.72,
+          0.25
+        ],
         "DecalOpacity": 0.85,
         "DecalRoughness": 0.25,
         "DecalMetallic": 0.1,
         "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
+        "TranslucentColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "TranslucentOpacity": 0.42,
         "TranslucentRoughness": 0.08,
         "TranslucentIOR": 1.45,
         "TranslucentEmissive": 0.35,
         "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
+        "SkelColor": [
+          0.76,
+          0.78,
+          0.84
+        ],
         "SkelMetallic": 0.65,
         "SkelRoughness": 0.32,
         "SkelAnimSpeed": 1,
         "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
+        "VegBaseColor": [
+          0.14,
+          0.36,
+          0.12
+        ],
+        "VegTipColor": [
+          0.38,
+          0.68,
+          0.2
+        ],
         "VegWindStrength": 14,
         "VegWindSpeed": 1.8,
         "VegRoughness": 0.52
@@ -92,12 +159,28 @@
       "bEnabled": true,
       "bRemovable": false,
       "Transform": {
-        "Position": [0, 0, 0],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
+        "Position": [
+          0,
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
       },
       "Payload": {
-        "LightColor": [1, 0.96, 0.88],
+        "LightColor": [
+          1,
+          0.96,
+          0.88
+        ],
         "LightIntensity": 5.2,
         "LightRadius": 450,
         "bCastShadow": false,
@@ -106,97 +189,81 @@
         "CloudDensity": 0.85,
         "WindSpeed": 1,
         "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
+        "ParticleSpawnExtent": [
+          500,
+          700,
+          340
+        ],
+        "ParticleColorA": [
+          1,
+          0.55,
+          0.16
+        ],
+        "ParticleColorB": [
+          0.82,
+          0.9,
+          1
+        ],
         "ParticleCount": 1024,
         "ParticleEmission": 1.8,
         "ParticleSizeScale": 1,
         "ParticleSimSpeed": 1,
         "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
+        "BillboardColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
+        "BillboardSize": [
+          64,
+          64
+        ],
         "BillboardStyle": 1,
         "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
+        "DecalHalfExtents": [
+          120,
+          120,
+          60
+        ],
+        "DecalColor": [
+          0.95,
+          0.72,
+          0.25
+        ],
         "DecalOpacity": 0.85,
         "DecalRoughness": 0.25,
         "DecalMetallic": 0.1,
         "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
+        "TranslucentColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "TranslucentOpacity": 0.42,
         "TranslucentRoughness": 0.08,
         "TranslucentIOR": 1.45,
         "TranslucentEmissive": 0.35,
         "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
+        "SkelColor": [
+          0.76,
+          0.78,
+          0.84
+        ],
         "SkelMetallic": 0.65,
         "SkelRoughness": 0.32,
         "SkelAnimSpeed": 1,
         "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 3,
-      "ParentId": 0,
-      "Name": "大气与体积云",
-      "Type": "SkyAtmosphere",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [0, 0, 0],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
+        "VegBaseColor": [
+          0.14,
+          0.36,
+          0.12
+        ],
+        "VegTipColor": [
+          0.38,
+          0.68,
+          0.2
+        ],
         "VegWindStrength": 14,
         "VegWindSpeed": 1.8,
         "VegRoughness": 0.52
@@ -210,12 +277,28 @@
       "bEnabled": true,
       "bRemovable": false,
       "Transform": {
-        "Position": [0, 0, 0],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
+        "Position": [
+          0,
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
       },
       "Payload": {
-        "LightColor": [1, 0.96, 0.88],
+        "LightColor": [
+          1,
+          0.96,
+          0.88
+        ],
         "LightIntensity": 5.2,
         "LightRadius": 450,
         "bCastShadow": false,
@@ -224,38 +307,81 @@
         "CloudDensity": 0.85,
         "WindSpeed": 1,
         "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
+        "ParticleSpawnExtent": [
+          500,
+          700,
+          340
+        ],
+        "ParticleColorA": [
+          1,
+          0.55,
+          0.16
+        ],
+        "ParticleColorB": [
+          0.82,
+          0.9,
+          1
+        ],
         "ParticleCount": 1024,
         "ParticleEmission": 1.8,
         "ParticleSizeScale": 1,
         "ParticleSimSpeed": 1,
         "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
+        "BillboardColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
+        "BillboardSize": [
+          64,
+          64
+        ],
         "BillboardStyle": 1,
         "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
+        "DecalHalfExtents": [
+          120,
+          120,
+          60
+        ],
+        "DecalColor": [
+          0.95,
+          0.72,
+          0.25
+        ],
         "DecalOpacity": 0.85,
         "DecalRoughness": 0.25,
         "DecalMetallic": 0.1,
         "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
+        "TranslucentColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "TranslucentOpacity": 0.42,
         "TranslucentRoughness": 0.08,
         "TranslucentIOR": 1.45,
         "TranslucentEmissive": 0.35,
         "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
+        "SkelColor": [
+          0.76,
+          0.78,
+          0.84
+        ],
         "SkelMetallic": 0.65,
         "SkelRoughness": 0.32,
         "SkelAnimSpeed": 1,
         "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
+        "VegBaseColor": [
+          0.14,
+          0.36,
+          0.12
+        ],
+        "VegTipColor": [
+          0.38,
+          0.68,
+          0.2
+        ],
         "VegWindStrength": 14,
         "VegWindSpeed": 1.8,
         "VegRoughness": 0.52
@@ -269,12 +395,28 @@
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [2.5, -1, 319],
-        "Rotation": [-43.0795, 31.5043, 0],
-        "Scale": [1, 1, 1]
+        "Position": [
+          2.5,
+          -1,
+          319
+        ],
+        "Rotation": [
+          -43.0795,
+          31.5043,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
       },
       "Payload": {
-        "LightColor": [1, 0.96, 0.88],
+        "LightColor": [
+          1,
+          0.96,
+          0.88
+        ],
         "LightIntensity": 5.2,
         "LightRadius": 450,
         "bCastShadow": true,
@@ -283,982 +425,81 @@
         "CloudDensity": 0.85,
         "WindSpeed": 1,
         "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
+        "ParticleSpawnExtent": [
+          500,
+          700,
+          340
+        ],
+        "ParticleColorA": [
+          1,
+          0.55,
+          0.16
+        ],
+        "ParticleColorB": [
+          0.82,
+          0.9,
+          1
+        ],
         "ParticleCount": 1024,
         "ParticleEmission": 1.8,
         "ParticleSizeScale": 1,
         "ParticleSimSpeed": 1,
         "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
+        "BillboardColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
+        "BillboardSize": [
+          64,
+          64
+        ],
         "BillboardStyle": 1,
         "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
+        "DecalHalfExtents": [
+          120,
+          120,
+          60
+        ],
+        "DecalColor": [
+          0.95,
+          0.72,
+          0.25
+        ],
         "DecalOpacity": 0.85,
         "DecalRoughness": 0.25,
         "DecalMetallic": 0.1,
         "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
+        "TranslucentColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "TranslucentOpacity": 0.42,
         "TranslucentRoughness": 0.08,
         "TranslucentIOR": 1.45,
         "TranslucentEmissive": 0.35,
         "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
+        "SkelColor": [
+          0.76,
+          0.78,
+          0.84
+        ],
         "SkelMetallic": 0.65,
         "SkelRoughness": 0.32,
         "SkelAnimSpeed": 1,
         "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 6,
-      "ParentId": 4,
-      "Name": "点光源_01",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [46.4402, -1, 148.322],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0, 0.2],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 7,
-      "ParentId": 4,
-      "Name": "点光源_02",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [68.6126, 26.3848, 183.754],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.375, 0.2],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 8,
-      "ParentId": 4,
-      "Name": "点光源_03",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [72.6304, 69.1304, 202.522],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.75, 0.2],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 9,
-      "ParentId": 4,
-      "Name": "点光源_04",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [51.0239, 116.147, 195.799],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.875, 1, 0.2],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 10,
-      "ParentId": 4,
-      "Name": "点光源_05",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [2.5, 42.9402, 166.747],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.5, 1, 0.2],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 11,
-      "ParentId": 4,
-      "Name": "点光源_06",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-24.8848, 65.1126, 129.029],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.125, 1, 0.2],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 12,
-      "ParentId": 4,
-      "Name": "点光源_07",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-67.6304, 69.1304, 100.386],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.2, 1, 0.25],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 13,
-      "ParentId": 4,
-      "Name": "点光源_08",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-114.647, 47.5238, 94.2876],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.2, 1, 0.625],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 14,
-      "ParentId": 4,
-      "Name": "点光源_09",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-41.4402, -1, 113.603],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.2, 1, 1],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 15,
-      "ParentId": 4,
-      "Name": "点光源_10",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-63.6126, -28.3848, 149.247],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.2, 0.625, 1],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 16,
-      "ParentId": 4,
-      "Name": "点光源_11",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-67.6304, -71.1304, 184.457],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.2, 0.25, 1],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 17,
-      "ParentId": 4,
-      "Name": "点光源_12",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-46.0238, -118.147, 202.672],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.125, 0.2, 1],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 18,
-      "ParentId": 4,
-      "Name": "点光源_13",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [2.5, -44.9402, 195.325],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.5, 0.2, 1],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 19,
-      "ParentId": 4,
-      "Name": "点光源_14",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [29.8848, -67.1126, 165.873],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [0.875, 0.2, 1],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 20,
-      "ParentId": 4,
-      "Name": "点光源_15",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [72.6304, -71.1304, 128.166],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.2, 0.75],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 21,
-      "ParentId": 4,
-      "Name": "点光源_16",
-      "Type": "PointLight",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [119.647, -49.5239, 99.9392],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.2, 0.375],
-        "LightIntensity": 0.625,
-        "LightRadius": 220,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
+        "VegBaseColor": [
+          0.14,
+          0.36,
+          0.12
+        ],
+        "VegTipColor": [
+          0.38,
+          0.68,
+          0.2
+        ],
         "VegWindStrength": 14,
         "VegWindSpeed": 1.8,
         "VegRoughness": 0.52
@@ -1272,12 +513,28 @@
       "bEnabled": true,
       "bRemovable": false,
       "Transform": {
-        "Position": [0, 0, 0],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
+        "Position": [
+          0,
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
       },
       "Payload": {
-        "LightColor": [1, 0.96, 0.88],
+        "LightColor": [
+          1,
+          0.96,
+          0.88
+        ],
         "LightIntensity": 5.2,
         "LightRadius": 450,
         "bCastShadow": false,
@@ -1286,38 +543,81 @@
         "CloudDensity": 0.85,
         "WindSpeed": 1,
         "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
+        "ParticleSpawnExtent": [
+          500,
+          700,
+          340
+        ],
+        "ParticleColorA": [
+          1,
+          0.55,
+          0.16
+        ],
+        "ParticleColorB": [
+          0.82,
+          0.9,
+          1
+        ],
         "ParticleCount": 1024,
         "ParticleEmission": 1.8,
         "ParticleSizeScale": 1,
         "ParticleSimSpeed": 1,
         "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
+        "BillboardColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
+        "BillboardSize": [
+          64,
+          64
+        ],
         "BillboardStyle": 1,
         "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
+        "DecalHalfExtents": [
+          120,
+          120,
+          60
+        ],
+        "DecalColor": [
+          0.95,
+          0.72,
+          0.25
+        ],
         "DecalOpacity": 0.85,
         "DecalRoughness": 0.25,
         "DecalMetallic": 0.1,
         "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
+        "TranslucentColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "TranslucentOpacity": 0.42,
         "TranslucentRoughness": 0.08,
         "TranslucentIOR": 1.45,
         "TranslucentEmissive": 0.35,
         "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
+        "SkelColor": [
+          0.76,
+          0.78,
+          0.84
+        ],
         "SkelMetallic": 0.65,
         "SkelRoughness": 0.32,
         "SkelAnimSpeed": 1,
         "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
+        "VegBaseColor": [
+          0.14,
+          0.36,
+          0.12
+        ],
+        "VegTipColor": [
+          0.38,
+          0.68,
+          0.2
+        ],
         "VegWindStrength": 14,
         "VegWindSpeed": 1.8,
         "VegRoughness": 0.52
@@ -1331,12 +631,28 @@
       "bEnabled": true,
       "bRemovable": false,
       "Transform": {
-        "Position": [0, 0, 0],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
+        "Position": [
+          0,
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
       },
       "Payload": {
-        "LightColor": [1, 0.96, 0.88],
+        "LightColor": [
+          1,
+          0.96,
+          0.88
+        ],
         "LightIntensity": 5.2,
         "LightRadius": 450,
         "bCastShadow": true,
@@ -1345,687 +661,81 @@
         "CloudDensity": 0.85,
         "WindSpeed": 1,
         "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
+        "ParticleSpawnExtent": [
+          500,
+          700,
+          340
+        ],
+        "ParticleColorA": [
+          1,
+          0.55,
+          0.16
+        ],
+        "ParticleColorB": [
+          0.82,
+          0.9,
+          1
+        ],
         "ParticleCount": 1024,
         "ParticleEmission": 1.8,
         "ParticleSizeScale": 1,
         "ParticleSimSpeed": 1,
         "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
+        "BillboardColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
+        "BillboardSize": [
+          64,
+          64
+        ],
         "BillboardStyle": 1,
         "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
+        "DecalHalfExtents": [
+          120,
+          120,
+          60
+        ],
+        "DecalColor": [
+          0.95,
+          0.72,
+          0.25
+        ],
         "DecalOpacity": 0.85,
         "DecalRoughness": 0.25,
         "DecalMetallic": 0.1,
         "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
+        "TranslucentColor": [
+          0.35,
+          0.85,
+          1
+        ],
         "TranslucentOpacity": 0.42,
         "TranslucentRoughness": 0.08,
         "TranslucentIOR": 1.45,
         "TranslucentEmissive": 0.35,
         "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
+        "SkelColor": [
+          0.76,
+          0.78,
+          0.84
+        ],
         "SkelMetallic": 0.65,
         "SkelRoughness": 0.32,
         "SkelAnimSpeed": 1,
         "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 24,
-      "ParentId": 0,
-      "Name": "特效与公告牌",
-      "Type": "Folder",
-      "bEnabled": true,
-      "bRemovable": false,
-      "Transform": {
-        "Position": [0, 0, 0],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 25,
-      "ParentId": 24,
-      "Name": "中庭浮尘与火烬",
-      "Type": "ParticleEmitter",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [2.5, -1, 94.5],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [100, 100, 80],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 26,
-      "ParentId": 24,
-      "Name": "中庭公告牌_01",
-      "Type": "Billboard",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-67.2464, 33.8732, 104.62],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [1, 0.78, 0.3],
-        "BillboardIntensity": 2.6,
-        "BillboardSize": [58, 58],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 27,
-      "ParentId": 24,
-      "Name": "中庭公告牌_02",
-      "Type": "Billboard",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [72.2464, 33.8732, 174.62],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.32, 0.86, 1],
-        "BillboardIntensity": 2.8,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 2,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 28,
-      "ParentId": 24,
-      "Name": "中庭地面纹章贴花",
-      "Type": "Decal",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [2.5, -1, 5],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [135, 135, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.28,
-        "DecalMetallic": 0.35,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 29,
-      "ParentId": 24,
-      "Name": "中庭潮湿水渍贴花",
-      "Type": "Decal",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [122.5, 79, 5],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [160, 140, 55],
-        "DecalColor": [0.18, 0.22, 0.28],
-        "DecalOpacity": 0.65,
-        "DecalRoughness": 0.06,
-        "DecalMetallic": 0.05,
-        "DecalStyle": 3,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 30,
-      "ParentId": 24,
-      "Name": "中庭水晶球",
-      "Type": "TranslucentMesh",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [2.5, -1, 69.7464],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.32, 0.84, 1],
-        "TranslucentOpacity": 0.38,
-        "TranslucentRoughness": 0.06,
-        "TranslucentIOR": 1.5,
-        "TranslucentEmissive": 0.3,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 31,
-      "ParentId": 24,
-      "Name": "中庭彩色玻璃幕板",
-      "Type": "TranslucentMesh",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-117.5, -1, 84.7464],
-        "Rotation": [0, 18, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [1, 0.68, 0.28],
-        "TranslucentOpacity": 0.34,
-        "TranslucentRoughness": 0.1,
-        "TranslucentIOR": 1.48,
-        "TranslucentEmissive": 0.22,
-        "TranslucentShape": 1,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 32,
-      "ParentId": 24,
-      "Name": "中庭机械守卫 (骨骼动画)",
-      "Type": "SkeletalMesh",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [2.5, -121, 0],
-        "Rotation": [0, -90, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.86],
-        "SkelMetallic": 0.72,
-        "SkelRoughness": 0.28,
-        "SkelAnimSpeed": 1.15,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 33,
-      "ParentId": 24,
-      "Name": "中庭蕨类植被_01",
-      "Type": "Vegetation",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-137.5, 59, 0],
-        "Rotation": [0, 0, 0],
-        "Scale": [1, 1, 1]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
-        "VegWindStrength": 14,
-        "VegWindSpeed": 1.8,
-        "VegRoughness": 0.52
-      }
-    },
-    {
-      "Id": 34,
-      "ParentId": 24,
-      "Name": "中庭蕨类植被_02",
-      "Type": "Vegetation",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [142.5, -61, 0],
-        "Rotation": [0, 0, 0],
-        "Scale": [1.15, 1.15, 1.25]
-      },
-      "Payload": {
-        "LightColor": [1, 0.96, 0.88],
-        "LightIntensity": 5.2,
-        "LightRadius": 450,
-        "bCastShadow": false,
-        "PrimitiveIndex": -1,
-        "CloudCoverage": 0.48,
-        "CloudDensity": 0.85,
-        "WindSpeed": 1,
-        "AerialFogDensity": 4.5e-05,
-        "ParticleSpawnExtent": [500, 700, 340],
-        "ParticleColorA": [1, 0.55, 0.16],
-        "ParticleColorB": [0.82, 0.9, 1],
-        "ParticleCount": 1024,
-        "ParticleEmission": 1.8,
-        "ParticleSizeScale": 1,
-        "ParticleSimSpeed": 1,
-        "ParticleSoftFadeCm": 35,
-        "BillboardColor": [0.35, 0.85, 1],
-        "BillboardIntensity": 2.4,
-        "BillboardSize": [64, 64],
-        "BillboardStyle": 1,
-        "BillboardSoftFadeCm": 25,
-        "DecalHalfExtents": [120, 120, 60],
-        "DecalColor": [0.95, 0.72, 0.25],
-        "DecalOpacity": 0.85,
-        "DecalRoughness": 0.25,
-        "DecalMetallic": 0.1,
-        "DecalStyle": 0,
-        "TranslucentColor": [0.35, 0.85, 1],
-        "TranslucentOpacity": 0.42,
-        "TranslucentRoughness": 0.08,
-        "TranslucentIOR": 1.45,
-        "TranslucentEmissive": 0.35,
-        "TranslucentShape": 0,
-        "SkelColor": [0.76, 0.78, 0.84],
-        "SkelMetallic": 0.65,
-        "SkelRoughness": 0.32,
-        "SkelAnimSpeed": 1,
-        "SkelAnimClip": 2,
-        "VegBaseColor": [0.14, 0.36, 0.12],
-        "VegTipColor": [0.38, 0.68, 0.2],
+        "VegBaseColor": [
+          0.14,
+          0.36,
+          0.12
+        ],
+        "VegTipColor": [
+          0.38,
+          0.68,
+          0.2
+        ],
         "VegWindStrength": 14,
         "VegWindSpeed": 1.8,
         "VegRoughness": 0.52
@@ -2037,2472 +747,7 @@
     "Duration": 10,
     "PlaybackRate": 1,
     "bLoop": true,
-    "bPlaying": true,
-    "Tracks": [
-      {
-        "TargetNodeId": 6,
-        "CachedNodeName": "点光源_01",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [46.4402, -1, 148.322],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [44.2896, 12.5783, 180.651],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [38.0484, 24.8274, 200.631],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [28.3274, 34.5484, 200.631],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [16.0783, 40.7896, 180.651],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [2.5, 42.9402, 148.322],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [-11.0783, 40.7896, 115.994],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, 34.5484, 96.0144],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [-33.0484, 24.8274, 96.0144],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, 12.5783, 115.994],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [-41.4402, -1, 148.322],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, -14.5783, 180.651],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-33.0484, -26.8274, 200.631],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, -36.5484, 200.631],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [-11.0783, -42.7896, 180.651],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [2.5, -44.9402, 148.322],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [16.0783, -42.7896, 115.994],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [28.3274, -36.5484, 96.0144],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [38.0484, -26.8274, 96.0144],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [44.2896, -14.5783, 115.994],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [46.4402, -0.999992, 148.322],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 7,
-        "CachedNodeName": "点光源_02",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [68.6126, 26.3848, 183.754],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [39.8899, 60.0148, 201.714],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [-3.11452, 70.3392, 199.279],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [-43.9744, 53.4145, 177.381],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [-67.0826, 15.7053, 144.383],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [-63.6126, -28.3848, 112.891],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [-34.8899, -62.0148, 94.9314],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [8.11452, -72.3392, 97.3659],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [48.9744, -55.4145, 119.264],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [72.0826, -17.7053, 152.262],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [68.6126, 26.3848, 183.754],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [39.8899, 60.0148, 201.714],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-3.11454, 70.3392, 199.279],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-43.9744, 53.4145, 177.381],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [-67.0826, 15.7053, 144.383],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [-63.6126, -28.3848, 112.891],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [-34.8899, -62.0148, 94.9314],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [8.11457, -72.3392, 97.366],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [48.9744, -55.4145, 119.264],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [72.0826, -17.7053, 152.262],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [68.6126, 26.3848, 183.754],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 8,
-        "CachedNodeName": "点光源_03",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [72.6304, 69.1304, 202.522],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [-13.0151, 96.9583, 197.666],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [-85.8695, 44.0265, 173.962],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [-85.8695, -46.0265, 140.465],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [-13.0151, -98.9583, 109.969],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [72.6304, -71.1304, 94.1227],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [100.458, 14.5151, 98.9792],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [47.5265, 87.3695, 122.683],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [-42.5265, 87.3694, 156.18],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [-95.4583, 14.515, 186.676],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, -71.1304, 202.522],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [18.0151, -98.9583, 197.666],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [90.8695, -46.0264, 173.962],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [90.8694, 44.0265, 140.464],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [18.015, 96.9583, 109.969],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, 69.1304, 94.1227],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [-95.4583, -16.5151, 98.9792],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [-42.5264, -89.3695, 122.683],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [47.5266, -89.3694, 156.18],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [100.458, -16.5151, 186.676],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [72.6304, 69.1304, 202.522],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 9,
-        "CachedNodeName": "点光源_04",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [51.0239, 116.147, 195.799],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [12.4485, 125.408, 170.411],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [-27.1006, 122.295, 136.586],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [-63.7523, 107.114, 107.244],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [-93.9187, 81.3493, 93.5924],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [-114.647, 47.5238, 100.846],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [-123.908, 8.94852, 126.234],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-120.795, -30.6006, 160.059],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [-105.614, -67.2523, 189.401],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [-79.8493, -97.4187, 203.053],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [-46.0239, -118.147, 195.799],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-7.44853, -127.408, 170.411],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [32.1006, -124.295, 136.586],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [68.7523, -109.114, 107.244],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [98.9187, -83.3493, 93.5924],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [119.647, -49.5239, 100.846],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [128.908, -10.9485, 126.234],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [125.795, 28.6007, 160.059],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [110.614, 65.2523, 189.401],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [84.8493, 95.4187, 203.053],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [51.0238, 116.147, 195.799],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 10,
-        "CachedNodeName": "点光源_05",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [2.5, 42.9402, 166.747],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, 34.5484, 132.768],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, 12.5783, 104.73],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, -14.5783, 93.3432],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, -36.5484, 102.957],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [2.5, -44.9402, 129.898],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [28.3274, -36.5484, 163.877],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [44.2896, -14.5783, 191.915],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [44.2896, 12.5783, 203.302],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [28.3274, 34.5484, 193.688],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [2.49999, 42.9402, 166.747],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, 34.5484, 132.768],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, 12.5783, 104.73],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, -14.5783, 93.3432],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, -36.5484, 102.957],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [2.49999, -44.9402, 129.898],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [28.3274, -36.5484, 163.877],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [44.2896, -14.5783, 191.915],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [44.2896, 12.5783, 203.302],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [28.3274, 34.5484, 193.688],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [2.5, 42.9402, 166.747],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 11,
-        "CachedNodeName": "点光源_06",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [-24.8848, 65.1126, 129.029],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [-67.0826, 15.7053, 102.44],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [-51.9145, -47.4744, 93.3763],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [8.11452, -72.3392, 105.3],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [63.5148, -38.3899, 133.657],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [68.6126, 26.3847, 167.616],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [19.2053, 68.5826, 194.205],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-43.9744, 53.4145, 203.269],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [-68.8392, -6.61452, 191.345],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [-34.8899, -62.0148, 162.988],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [29.8847, -67.1126, 129.029],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [72.0826, -17.7053, 102.44],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [56.9145, 45.4744, 93.3763],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-3.11452, 70.3392, 105.3],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [-58.5148, 36.3899, 133.657],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [-63.6126, -28.3847, 167.616],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [-14.2053, -70.5826, 194.205],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [48.9744, -55.4145, 203.269],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [73.8392, 4.61459, 191.345],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [39.8899, 60.0147, 162.988],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [-24.8847, 65.1126, 129.029],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 12,
-        "CachedNodeName": "点光源_07",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, 69.1304, 100.386],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [-85.8695, 44.0265, 93.6917],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [-95.4583, 14.5151, 107.865],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [-95.4583, -16.5151, 137.491],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [-85.8695, -46.0265, 171.255],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, -71.1304, 196.259],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [-42.5265, -89.3695, 202.953],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-13.0151, -98.9583, 188.78],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [18.0151, -98.9583, 159.154],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [47.5265, -89.3695, 125.39],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [72.6304, -71.1304, 100.386],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [90.8695, -46.0265, 93.6917],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [100.458, -16.5151, 107.865],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [100.458, 14.5151, 137.491],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [90.8695, 44.0265, 171.255],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [72.6304, 69.1304, 196.259],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [47.5265, 87.3695, 202.953],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [18.015, 96.9583, 188.78],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [-13.0151, 96.9583, 159.154],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-42.5265, 87.3695, 125.39],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, 69.1304, 100.386],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 13,
-        "CachedNodeName": "点光源_08",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [-114.647, 47.5238, 94.2876],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [-120.795, -30.6006, 110.637],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [-79.8493, -97.4187, 141.381],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [-7.44853, -127.408, 174.776],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [68.7523, -109.114, 198.067],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [119.647, -49.5238, 202.357],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [125.795, 28.6007, 186.008],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [84.8493, 95.4187, 155.264],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [12.4485, 125.408, 121.869],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [-63.7523, 107.114, 98.5777],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [-114.647, 47.5238, 94.2876],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-120.795, -30.6006, 110.637],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-79.8493, -97.4187, 141.381],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-7.44845, -127.408, 174.776],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [68.7523, -109.114, 198.067],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [119.647, -49.5238, 202.357],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [125.795, 28.6007, 186.008],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [84.8493, 95.4187, 155.264],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [12.4484, 125.408, 121.869],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-63.7523, 107.114, 98.5777],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [-114.647, 47.5238, 94.2876],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 14,
-        "CachedNodeName": "点光源_09",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [-41.4402, -1, 113.603],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, -36.5484, 145.306],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [16.0783, -42.7896, 178.162],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [44.2896, -14.5783, 199.62],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [38.0484, 24.8274, 201.484],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [2.49999, 42.9402, 183.042],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [-33.0484, 24.8274, 151.339],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, -14.5783, 118.483],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [-11.0783, -42.7896, 97.0251],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [28.3275, -36.5484, 95.161],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [46.4402, -0.999985, 113.603],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [28.3274, 34.5484, 145.306],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-11.0783, 40.7896, 178.162],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, 12.5783, 199.62],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [-33.0484, -26.8275, 201.484],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [2.49997, -44.9402, 183.042],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [38.0484, -26.8274, 151.339],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [44.2896, 12.5783, 118.483],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [16.0783, 40.7897, 97.0251],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, 34.5484, 95.161],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [-41.4402, -0.999974, 113.603],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 15,
-        "CachedNodeName": "点光源_10",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [-63.6126, -28.3848, 149.247],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [-51.9145, -47.4744, 181.394],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [-34.8899, -62.0148, 200.909],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [-14.2053, -70.5826, 200.337],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [8.11452, -72.3392, 179.898],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [29.8848, -67.1126, 147.398],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [48.9744, -55.4145, 115.251],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [63.5148, -38.3899, 95.736],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [72.0826, -17.7053, 96.3075],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [73.8392, 4.61453, 116.747],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [68.6126, 26.3847, 149.247],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [56.9145, 45.4744, 181.394],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [39.8899, 60.0148, 200.909],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [19.2053, 68.5826, 200.337],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [-3.11451, 70.3392, 179.898],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [-24.8848, 65.1126, 147.398],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [-43.9744, 53.4145, 115.251],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [-58.5148, 36.3899, 95.736],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [-67.0826, 15.7052, 96.3075],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-68.8392, -6.61452, 116.747],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [-63.6126, -28.3848, 149.247],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 16,
-        "CachedNodeName": "点光源_11",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, -71.1304, 184.457],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [-13.0151, -98.9583, 201.928],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [47.5265, -89.3695, 198.924],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [90.8695, -46.0265, 176.592],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [100.458, 14.5151, 143.462],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [72.6304, 69.1304, 112.188],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [18.015, 96.9583, 94.717],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-42.5265, 87.3695, 97.7212],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [-85.8695, 44.0265, 120.053],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [-95.4583, -16.5151, 153.183],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, -71.1304, 184.457],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-13.015, -98.9583, 201.928],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [47.5266, -89.3694, 198.924],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [90.8695, -46.0264, 176.592],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [100.458, 14.515, 143.462],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [72.6304, 69.1304, 112.188],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [18.0151, 96.9583, 94.7169],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [-42.5265, 87.3695, 97.7212],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [-85.8695, 44.0265, 120.053],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-95.4583, -16.5151, 153.183],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [-67.6303, -71.1305, 184.457],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 17,
-        "CachedNodeName": "点光源_12",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [-46.0238, -118.147, 202.672],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [68.7523, -109.114, 197.25],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [128.908, -10.9485, 173.14],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [84.8493, 95.4187, 139.55],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [-27.1007, 122.295, 109.311],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [-114.647, 47.5238, 93.9732],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [-105.614, -67.2524, 99.3947],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-7.44845, -127.408, 123.505],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [98.9187, -83.3493, 157.095],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [125.795, 28.6007, 187.334],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [51.0238, 116.147, 202.672],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-63.7524, 107.114, 197.25],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-123.908, 8.94833, 173.14],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-79.8493, -97.4187, 139.55],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [32.1007, -124.295, 109.311],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [119.647, -49.5238, 93.9732],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [110.614, 65.2524, 99.3947],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [12.4483, 125.408, 123.505],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [-93.9188, 81.3491, 157.095],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-120.795, -30.6007, 187.334],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [-46.0238, -118.147, 202.672],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 18,
-        "CachedNodeName": "点光源_13",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [2.5, -44.9402, 195.325],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [16.0783, -42.7896, 169.561],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [28.3274, -36.5484, 135.684],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [38.0484, -26.8274, 106.635],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [44.2896, -14.5783, 93.5086],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [46.4402, -0.999992, 101.32],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [44.2896, 12.5783, 127.084],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [38.0484, 24.8274, 160.961],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [28.3274, 34.5484, 190.01],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [16.0783, 40.7896, 203.136],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [2.49999, 42.9402, 195.325],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-11.0783, 40.7896, 169.561],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, 34.5484, 135.684],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-33.0484, 24.8274, 106.635],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, 12.5783, 93.5086],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [-41.4402, -1, 101.32],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [-39.2896, -14.5783, 127.084],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [-33.0484, -26.8274, 160.961],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [-23.3274, -36.5484, 190.01],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-11.0783, -42.7896, 203.136],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [2.50003, -44.9402, 195.325],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 19,
-        "CachedNodeName": "点光源_14",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [29.8848, -67.1126, 165.873],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [63.5148, -38.3899, 131.883],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [73.8392, 4.61453, 104.172],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [56.9145, 45.4744, 93.3256],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [19.2053, 68.5826, 103.486],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [-24.8848, 65.1126, 130.772],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [-58.5148, 36.3899, 164.762],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-68.8392, -6.61452, 192.473],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [-51.9145, -47.4744, 203.319],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [-14.2053, -70.5826, 193.159],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [29.8847, -67.1126, 165.873],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [63.5148, -38.3899, 131.883],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [73.8392, 4.61455, 104.172],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [56.9145, 45.4744, 93.3256],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [19.2053, 68.5826, 103.486],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [-24.8848, 65.1126, 130.772],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [-58.5148, 36.3899, 164.762],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [-68.8392, -6.61457, 192.473],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [-51.9145, -47.4744, 203.319],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-14.2053, -70.5826, 193.159],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [29.8848, -67.1126, 165.873],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 20,
-        "CachedNodeName": "点光源_15",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [72.6304, -71.1304, 128.166],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [100.458, 14.5151, 101.937],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [47.5265, 87.3695, 93.425],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [-42.5265, 87.3694, 105.882],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [-95.4583, 14.5151, 134.55],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, -71.1304, 168.479],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [18.0151, -98.9583, 194.708],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [90.8695, -46.0264, 203.22],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [90.8694, 44.0265, 190.763],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [18.015, 96.9583, 162.095],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [-67.6304, 69.1304, 128.166],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-95.4583, -16.5151, 101.937],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-42.5264, -89.3695, 93.425],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [47.5266, -89.3694, 105.882],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [100.458, -16.5149, 134.55],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [72.6304, 69.1304, 168.479],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [-13.0151, 96.9583, 194.708],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [-85.8695, 44.0264, 203.22],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [-85.8694, -46.0266, 190.763],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [-13.0151, -98.9583, 162.095],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [72.6304, -71.1304, 128.166],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      },
-      {
-        "TargetNodeId": 21,
-        "CachedNodeName": "点光源_16",
-        "bEnabled": true,
-        "Keyframes": [
-          {
-            "Time": 0,
-            "InterpMode": "Linear",
-            "Position": [119.647, -49.5239, 99.9392],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 0.5,
-            "InterpMode": "Linear",
-            "Position": [128.908, -10.9485, 93.8064],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1,
-            "InterpMode": "Linear",
-            "Position": [125.795, 28.6006, 108.497],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 1.5,
-            "InterpMode": "Linear",
-            "Position": [110.614, 65.2523, 138.399],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2,
-            "InterpMode": "Linear",
-            "Position": [84.8493, 95.4187, 172.092],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 2.5,
-            "InterpMode": "Linear",
-            "Position": [51.0238, 116.147, 196.706],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3,
-            "InterpMode": "Linear",
-            "Position": [12.4485, 125.408, 202.839],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 3.5,
-            "InterpMode": "Linear",
-            "Position": [-27.1007, 122.295, 188.148],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4,
-            "InterpMode": "Linear",
-            "Position": [-63.7523, 107.114, 158.246],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 4.5,
-            "InterpMode": "Linear",
-            "Position": [-93.9187, 81.3493, 124.553],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5,
-            "InterpMode": "Linear",
-            "Position": [-114.647, 47.5239, 99.9392],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 5.5,
-            "InterpMode": "Linear",
-            "Position": [-123.908, 8.94853, 93.8063],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6,
-            "InterpMode": "Linear",
-            "Position": [-120.795, -30.6006, 108.497],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 6.5,
-            "InterpMode": "Linear",
-            "Position": [-105.614, -67.2523, 138.399],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7,
-            "InterpMode": "Linear",
-            "Position": [-79.8494, -97.4186, 172.092],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 7.5,
-            "InterpMode": "Linear",
-            "Position": [-46.0239, -118.147, 196.706],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8,
-            "InterpMode": "Linear",
-            "Position": [-7.44857, -127.408, 202.839],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 8.5,
-            "InterpMode": "Linear",
-            "Position": [32.1006, -124.295, 188.148],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9,
-            "InterpMode": "Linear",
-            "Position": [68.7523, -109.114, 158.246],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 9.5,
-            "InterpMode": "Linear",
-            "Position": [98.9187, -83.3493, 124.553],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          },
-          {
-            "Time": 10,
-            "InterpMode": "Linear",
-            "Position": [119.647, -49.5238, 99.9392],
-            "Rotation": [0, 0, 0],
-            "Scale": [1, 1, 1]
-          }
-        ]
-      }
-    ]
+    "bPlaying": false,
+    "Tracks": []
   }
 }
