@@ -30,9 +30,9 @@ UnicornEngine 测试场景资产仓库，采用 **“单场景独立分支 + mai
 
 | 场景名 | 目录 | 来源 | 说明 | 百度网盘 |
 | :--- | :--- | :--- | :--- | :--- |
-| San Miguel | `SanMiguel/` | McGuire Archive | 约 1000 万三角形开放式庭院场景，适合测试几何管线与 Alpha-Test 植被 | *（待补充链接）* |
-| Lumberyard Bistro (Exterior / Interior) | `Bistro/` | McGuire Archive / NVIDIA ORCA | 室外与室内双场景（约 386 万三角形），适合测试多光源、PBR 与反射 | *（待补充链接）* |
-| Zero-Day | `ZeroDay/` | NVIDIA ORCA (Beeple) | 暗光 + 霓虹灯高自发光场景，适合测试时域降噪稳定性与体积雾 | *（待补充链接）* |
-| Intel Sponza | `IntelSponza/` | Intel Graphics Research | 现代 4K PBR 重制版 Sponza（含窗帘/常春藤/蜡烛/树木扩展包，可选） | *（待补充链接）* |
+| San Miguel | `SanMiguel/` | McGuire Archive | 约 1000 万三角形开放式庭院场景，适合测试几何管线与 Alpha-Test 植被 | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
+| Lumberyard Bistro (Exterior / Interior) | `Bistro/` | McGuire Archive / NVIDIA ORCA | 室外与室内双场景（约 386 万三角形），适合测试多光源、PBR 与反射 | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
+| Zero-Day | `ZeroDay/` | NVIDIA ORCA (Beeple) | 暗光 + 霓虹灯高自发光场景，适合测试时域降噪稳定性与体积雾 | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
+| Intel Sponza | `IntelSponza/` | Intel Graphics Research | 现代 4K PBR 重制版 Sponza（含窗帘/常春藤/蜡烛/树木扩展包，可选） | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
 
 > **使用方式**：从百度网盘下载对应压缩包后，解压至 `Content/Scenes/<SceneName>/` 目录，随后即可通过 `StartUnicornEditor.bat --scene Content\Scenes\<SceneName>\<SceneName>.uscene` 打开。
