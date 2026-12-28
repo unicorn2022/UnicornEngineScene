@@ -1505,7 +1505,7 @@
       "ParentId": 24,
       "Name": "中庭公告牌_01",
       "Type": "Billboard",
-      "bEnabled": true,
+      "bEnabled": false,
       "bRemovable": true,
       "Transform": {
         "Position": [-129.048, -328.415, 158.846],
@@ -1564,7 +1564,7 @@
       "ParentId": 24,
       "Name": "中庭公告牌_02",
       "Type": "Billboard",
-      "bEnabled": true,
+      "bEnabled": false,
       "bRemovable": true,
       "Transform": {
         "Position": [190.952, 91.5848, 228.846],
@@ -1741,7 +1741,7 @@
       "ParentId": 24,
       "Name": "中庭水晶球",
       "Type": "TranslucentMesh",
-      "bEnabled": true,
+      "bEnabled": false,
       "bRemovable": true,
       "Transform": {
         "Position": [110.952, -408.415, 53.846],
@@ -1800,7 +1800,7 @@
       "ParentId": 24,
       "Name": "中庭彩色玻璃幕板",
       "Type": "TranslucentMesh",
-      "bEnabled": true,
+      "bEnabled": false,
       "bRemovable": true,
       "Transform": {
         "Position": [-64.0475, -168.415, 68.846],
