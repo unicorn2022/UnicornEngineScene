@@ -1,0 +1,471 @@
+{
+  "SceneVersion": 1,
+  "Name": "LuoTianyiDate",
+  "ModelRelativePath": "Assets/LuoTianyiDateEnv.gltf",
+  "RequestedInstances": 1,
+  "RequestedLights": 6,
+  "PointLightIntensityScale": 1.0,
+  "bEnablePointLights": true,
+  "Camera": {
+    "Position": [
+      -278.0,
+      -58.0,
+      128.0
+    ],
+    "YawDeg": 15.8,
+    "PitchDeg": -3.2,
+    "FovDeg": 44.0,
+    "NearZ": 10.0,
+    "FarZ": 18000.0,
+    "MoveSpeed": 300.0
+  },
+  "DefaultCamera": {
+    "Position": [
+      -278.0,
+      -58.0,
+      128.0
+    ],
+    "YawDeg": 15.8,
+    "PitchDeg": -3.2,
+    "FovDeg": 44.0,
+    "NearZ": 10.0,
+    "FarZ": 18000.0,
+    "MoveSpeed": 300.0
+  },
+  "Nodes": [
+    {
+      "Id": 1,
+      "ParentId": 0,
+      "Name": "主摄像机",
+      "Type": "Camera",
+      "bEnabled": true,
+      "bRemovable": false,
+      "Transform": {
+        "Position": [-278.0, -58.0, 128.0],
+        "Rotation": [-3.2, 15.8, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {}
+    },
+    {
+      "Id": 2,
+      "ParentId": 0,
+      "Name": "渲染环境与全局光照",
+      "Type": "PostProcessAndGI",
+      "bEnabled": true,
+      "bRemovable": false,
+      "Transform": {
+        "Position": [0.0, 0.0, 0.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {}
+    },
+    {
+      "Id": 3,
+      "ParentId": 0,
+      "Name": "暮色晚霞与体积云",
+      "Type": "SkyAtmosphere",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [0.0, 0.0, 0.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "CloudCoverage": 0.44,
+        "CloudDensity": 0.80,
+        "WindSpeed": 0.75,
+        "AerialFogDensity": 0.000028
+      }
+    },
+    {
+      "Id": 4,
+      "ParentId": 0,
+      "Name": "光照",
+      "Type": "Folder",
+      "bEnabled": true,
+      "bRemovable": false,
+      "Transform": {
+        "Position": [0.0, 0.0, 0.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {}
+    },
+    {
+      "Id": 5,
+      "ParentId": 4,
+      "Name": "夕阳主方向光",
+      "Type": "DirectionalLight",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [200.0, -300.0, 500.0],
+        "Rotation": [-18.0, 56.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "LightColor": [1.0, 0.78, 0.56],
+        "LightIntensity": 2.45,
+        "bCastShadow": true
+      }
+    },
+    {
+      "Id": 6,
+      "ParentId": 4,
+      "Name": "餐桌烛灯",
+      "Type": "PointLight",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [26.0, 98.0, 96.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "LightColor": [1.0, 0.72, 0.36],
+        "LightIntensity": 1.85,
+        "LightRadius": 380.0,
+        "bCastShadow": true
+      }
+    },
+    {
+      "Id": 7,
+      "ParentId": 4,
+      "Name": "咖啡屋门廊暖灯",
+      "Type": "PointLight",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [95.0, 260.0, 240.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "LightColor": [1.0, 0.76, 0.44],
+        "LightIntensity": 1.9,
+        "LightRadius": 650.0,
+        "bCastShadow": true
+      }
+    },
+    {
+      "Id": 8,
+      "ParentId": 4,
+      "Name": "露台串灯主暖光",
+      "Type": "PointLight",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [-40.0, 30.0, 275.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "LightColor": [1.0, 0.82, 0.56],
+        "LightIntensity": 1.4,
+        "LightRadius": 780.0,
+        "bCastShadow": false
+      }
+    },
+    {
+      "Id": 9,
+      "ParentId": 4,
+      "Name": "湖畔复古路灯",
+      "Type": "PointLight",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [475.0, -160.0, 165.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "LightColor": [1.0, 0.78, 0.46],
+        "LightIntensity": 2.6,
+        "LightRadius": 650.0,
+        "bCastShadow": true
+      }
+    },
+    {
+      "Id": 10,
+      "ParentId": 4,
+      "Name": "天依轮廓柔光",
+      "Type": "PointLight",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [-120.0, -145.0, 175.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "LightColor": [0.76, 0.90, 1.0],
+        "LightIntensity": 0.95,
+        "LightRadius": 480.0,
+        "bCastShadow": false
+      }
+    },
+    {
+      "Id": 11,
+      "ParentId": 4,
+      "Name": "樱花树下暖光",
+      "Type": "PointLight",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [180.0, -155.0, 210.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "LightColor": [1.0, 0.80, 0.82],
+        "LightIntensity": 1.9,
+        "LightRadius": 600.0,
+        "bCastShadow": false
+      }
+    },
+    {
+      "Id": 12,
+      "ParentId": 0,
+      "Name": "场景几何体",
+      "Type": "Folder",
+      "bEnabled": true,
+      "bRemovable": false,
+      "Transform": {
+        "Position": [0.0, 0.0, 0.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {}
+    },
+    {
+      "Id": 13,
+      "ParentId": 12,
+      "Name": "LuoTianyiDateEnv_0",
+      "Type": "StaticMesh",
+      "bEnabled": true,
+      "bRemovable": false,
+      "Transform": {
+        "Position": [0.0, 0.0, 0.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "PrimitiveIndex": 0,
+        "bCastShadow": true
+      }
+    },
+    {
+      "Id": 14,
+      "ParentId": 0,
+      "Name": "特效与公告牌",
+      "Type": "Folder",
+      "bEnabled": true,
+      "bRemovable": false,
+      "Transform": {
+        "Position": [0.0, 0.0, 0.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {}
+    },
+    {
+      "Id": 15,
+      "ParentId": 14,
+      "Name": "洛天依 · 三月雨常服 (骨骼动画)",
+      "Type": "SkeletalMesh",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [0.0, 0.0, 0.0],
+        "Rotation": [0.0, -14.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "SkelModelRelativePath": "Assets/LuoTianyi.gltf",
+        "SkelColor": [1.0, 1.0, 1.0],
+        "SkelMetallic": 0.0,
+        "SkelRoughness": 0.55,
+        "SkelAnimSpeed": 1.0,
+        "SkelClipIndex": 1,
+        "SkelAnimMode": "Sequencer",
+        "SkelStateMachine": {
+          "EntryState": 0,
+          "FloatParams": [
+            { "Name": "Mood", "Value": 0.0, "MinValue": 0.0, "MaxValue": 100.0 }
+          ],
+          "States": [
+            { "Name": "约会待机", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [60.0, 80.0] },
+            { "Name": "挥手致意", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [270.0, 80.0] },
+            { "Name": "开心转圈", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [480.0, 80.0] },
+            { "Name": "甜蜜比心", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [270.0, 220.0] }
+          ],
+          "Transitions": [
+            { "FromState": 0, "ToState": 1, "ParamName": "Mood", "Op": "Greater", "Threshold": 25.0, "BlendDuration": 0.40 },
+            { "FromState": 1, "ToState": 0, "ParamName": "Mood", "Op": "LessEqual", "Threshold": 25.0, "BlendDuration": 0.40 },
+            { "FromState": 1, "ToState": 2, "ParamName": "Mood", "Op": "Greater", "Threshold": 55.0, "BlendDuration": 0.40 },
+            { "FromState": 2, "ToState": 3, "ParamName": "Mood", "Op": "Greater", "Threshold": 80.0, "BlendDuration": 0.40 }
+          ]
+        }
+      }
+    },
+    {
+      "Id": 16,
+      "ParentId": 14,
+      "Name": "落樱花瓣与晚风微光",
+      "Type": "ParticleEmitter",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [120.0, -40.0, 195.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "ParticleSpawnExtent": [380.0, 360.0, 190.0],
+        "ParticleColorA": [1.0, 0.72, 0.84],
+        "ParticleColorB": [1.0, 0.90, 0.62],
+        "ParticleCount": 360,
+        "ParticleEmission": 0.9,
+        "ParticleSizeScale": 0.52,
+        "ParticleSimSpeed": 0.58,
+        "ParticleSoftFadeCm": 30.0
+      }
+    },
+    {
+      "Id": 17,
+      "ParentId": 14,
+      "Name": "天依蓝音符水晶球",
+      "Type": "TranslucentMesh",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [38.0, 82.0, 83.0],
+        "Rotation": [0.0, 0.0, 0.0],
+        "Scale": [0.22, 0.22, 0.22]
+      },
+      "Payload": {
+        "TranslucentColor": [0.40, 0.82, 1.0],
+        "TranslucentOpacity": 0.44,
+        "TranslucentRoughness": 0.05,
+        "TranslucentIOR": 1.48,
+        "TranslucentEmissive": 0.45,
+        "TranslucentShape": 0
+      }
+    },
+    {
+      "Id": 18,
+      "ParentId": 14,
+      "Name": "露台花池蕨类_左",
+      "Type": "Vegetation",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [385.0, -395.0, 48.0],
+        "Rotation": [0.0, 20.0, 0.0],
+        "Scale": [0.95, 0.95, 0.95]
+      },
+      "Payload": {
+        "VegBaseColor": [0.16, 0.36, 0.14],
+        "VegTipColor": [0.46, 0.72, 0.24],
+        "VegWindStrength": 10.0,
+        "VegWindSpeed": 1.4,
+        "VegRoughness": 0.50
+      }
+    },
+    {
+      "Id": 19,
+      "ParentId": 14,
+      "Name": "露台花池蕨类_右",
+      "Type": "Vegetation",
+      "bEnabled": true,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [395.0, 275.0, 48.0],
+        "Rotation": [0.0, -35.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "VegBaseColor": [0.14, 0.34, 0.13],
+        "VegTipColor": [0.42, 0.68, 0.22],
+        "VegWindStrength": 10.0,
+        "VegWindSpeed": 1.5,
+        "VegRoughness": 0.50
+      }
+    },
+    {
+      "Id": 20,
+      "ParentId": 14,
+      "Name": "露台樱花印记贴花",
+      "Type": "Decal",
+      "bEnabled": false,
+      "bRemovable": true,
+      "Transform": {
+        "Position": [-65.0, -35.0, 2.0],
+        "Rotation": [0.0, 15.0, 0.0],
+        "Scale": [1.0, 1.0, 1.0]
+      },
+      "Payload": {
+        "DecalHalfExtents": [75.0, 75.0, 25.0],
+        "DecalColor": [1.0, 0.78, 0.86],
+        "DecalOpacity": 0.42,
+        "DecalRoughness": 0.35,
+        "DecalMetallic": 0.05,
+        "DecalStyle": 0,
+        "DecalBlendMode": 0,
+        "DecalSortOrder": 0
+      }
+    }
+  ],
+  "AnimationSequence": {
+    "Name": "与洛天依约会的一天 · 默认动画序列",
+    "Duration": 16.0,
+    "PlaybackRate": 1.0,
+    "bLoop": true,
+    "bPlaying": true,
+    "Tracks": [],
+    "SkeletalTracks": [
+      {
+        "TargetNodeId": 15,
+        "CachedNodeName": "洛天依 · 三月雨常服 (骨骼动画)",
+        "bEnabled": true,
+        "Sections": [
+          {
+            "StartTime": 0.0,
+            "EndTime": 4.2,
+            "ClipIndex": 1,
+            "PlayRate": 1.0,
+            "bLoop": true,
+            "StartOffset": 0.0
+          },
+          {
+            "StartTime": 3.7,
+            "EndTime": 8.3,
+            "ClipIndex": 0,
+            "PlayRate": 1.0,
+            "bLoop": true,
+            "StartOffset": 0.0
+          },
+          {
+            "StartTime": 7.8,
+            "EndTime": 12.4,
+            "ClipIndex": 2,
+            "PlayRate": 1.0,
+            "bLoop": true,
+            "StartOffset": 0.0
+          },
+          {
+            "StartTime": 11.9,
+            "EndTime": 16.0,
+            "ClipIndex": 3,
+            "PlayRate": 1.0,
+            "bLoop": true,
+            "StartOffset": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

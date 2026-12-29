@@ -1,0 +1,16 @@
+﻿# Scene-local generated binary caches (.uasset / Meshlet / custom material shader SPIR-V)
+**/Cache/
+Cache/
+*.uasset
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Large benchmark scenes (hosted externally on Baidu Netdisk)
+SanMiguel/
+Bistro/
+ZeroDay/
+IntelSponza/
+_tmp_dl/
