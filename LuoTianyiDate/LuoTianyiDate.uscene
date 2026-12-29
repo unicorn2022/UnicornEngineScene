@@ -2,7 +2,7 @@
   "SceneVersion": 1,
   "Name": "LuoTianyiDate",
   "ModelRelativePath": "Assets/LuoTianyiDateEnv.gltf",
-  "BgmRelativePath": "Assets/BGM_FengZhiZi.mp3",
+  "BgmRelativePath": "Assets/BGM_GokurakuJodo.mp3",
   "RequestedInstances": 1,
   "RequestedLights": 6,
   "PointLightIntensityScale": 1.0,
@@ -275,7 +275,7 @@
     {
       "Id": 15,
       "ParentId": 14,
-      "Name": "洛天依 · 流光协奏 (风之子舞蹈)",
+      "Name": "洛天依 · 流光协奏 (极乐净土)",
       "Type": "SkeletalMesh",
       "bEnabled": true,
       "bRemovable": true,
@@ -298,7 +298,7 @@
             { "Name": "Mood", "Value": 0.0, "MinValue": 0.0, "MaxValue": 100.0 }
           ],
           "States": [
-            { "Name": "风之子 · 完整舞台 (3:14)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [180.0, 120.0] }
+            { "Name": "极乐净土 · 完整舞台 (3:38)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [180.0, 120.0] }
           ],
           "Transitions": []
         }
@@ -413,8 +413,8 @@
     }
   ],
   "AnimationSequence": {
-    "Name": "与洛天依约会的一天 · 《风之子》完整舞台 (3:14)",
-    "Duration": 194.20,
+    "Name": "与洛天依约会的一天 · 《极乐净土》完整舞台 (3:38)",
+    "Duration": 218.10,
     "PlaybackRate": 1.0,
     "bLoop": true,
     "bPlaying": true,
@@ -422,12 +422,12 @@
     "SkeletalTracks": [
       {
         "TargetNodeId": 15,
-        "CachedNodeName": "洛天依 · 流光协奏 (风之子舞蹈)",
+        "CachedNodeName": "洛天依 · 流光协奏 (极乐净土)",
         "bEnabled": true,
         "Sections": [
           {
             "StartTime": 0.0,
-            "EndTime": 194.20,
+            "EndTime": 218.10,
             "ClipIndex": 0,
             "PlayRate": 1.0,
             "bLoop": true,
