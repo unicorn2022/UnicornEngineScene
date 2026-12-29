@@ -299,8 +299,7 @@
           ],
           "States": [
             { "Name": "极乐净土 (3:38)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 100.0] },
-            { "Name": "Lamb. (3:58)", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 100.0] },
-            { "Name": "WAVEFILE (1:35)", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [540.0, 100.0] }
+            { "Name": "Lamb. (3:58)", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 100.0] }
           ],
           "Transitions": []
         }
@@ -402,32 +401,6 @@
               "StartTime": 0.0,
               "EndTime": 238.10,
               "ClipIndex": 1,
-              "PlayRate": 1.0,
-              "bLoop": true,
-              "StartOffset": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "Name": "《WAVEFILE》经典舞台",
-      "BgmRelativePath": "Assets/BGM_Wavefile.mp3",
-      "Duration": 95.40,
-      "PlaybackRate": 1.0,
-      "bLoop": true,
-      "bPlaying": true,
-      "Tracks": [],
-      "SkeletalTracks": [
-        {
-          "TargetNodeId": 15,
-          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
-          "bEnabled": true,
-          "Sections": [
-            {
-              "StartTime": 0.0,
-              "EndTime": 95.40,
-              "ClipIndex": 2,
               "PlayRate": 1.0,
               "bLoop": true,
               "StartOffset": 0.0

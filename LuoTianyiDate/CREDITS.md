@@ -19,10 +19,6 @@
    - 歌曲：GARNiDELiA《Lamb.》
    - 动作：**yurie**（[`sm22498017`](https://www.nicovideo.jp/watch/sm22498017)），来源包 `Nankawa-Chie/lite3d-remake`
    - 骨骼匹配：`49/49`（**0 缺失**，核心 `16/16`，`両目` 443 键，表情 Morph `7/11` 已匹配）
-3. **《WAVEFILE》**（`ClipIndex 2`，`95.40s`）
-   - 歌曲：ラマーズP / LamazeP《WAVEFILE》（[`sm11938255`](https://www.nicovideo.jp/watch/sm11938255)）
-   - 动作：**hino**（[`sm13147122`](https://www.nicovideo.jp/watch/sm13147122)），来源包 Three.js 官方 MMD 示例（`wavefile_v2.vmd`，音频精确前置 `5.333s` 对齐）
-   - 骨骼匹配：`60/90`（缺失的 30 根均为初音专属领带/发束/袖口，躯干/四肢/30 指全匹配，`両目` 117 键，表情 Morph `9/10` 已匹配）
 
 > 注：UnicornEngine 当前实时驱动骨骼（含眼球 `両目/左目/右目` 视线跟踪），GPU 顶点 MorphTarget / BlendShape 面部表情蒙皮尚未接入运行时，因此角色面部保持默认精致状态不产生畸变。
 
