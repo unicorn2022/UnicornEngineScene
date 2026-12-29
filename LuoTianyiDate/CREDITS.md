@@ -9,19 +9,22 @@
 - **改模与绑定**：FYF714（模之屋：[YOgiGWpyWxmv](https://www.aplaybox.com/details/model/YOgiGWpyWxmv)）
 - 请遵守 [《Vsinger 同人创作规约》](https://vsinger.com/aboutus#版权说明) 及原模型随附规约：未经版权方许可不得用于任何盈利途径，模型任一部件仅可用于“洛天依”形象。
 
-## 音乐与 MMD 舞蹈序列（均可通过编辑器「动画序列」面板下拉切换）
-全部骨骼动画均由 `scripts/tools/import_vmd_to_gltf.py` 从公开 `.vmd` 动作数据解析转换（含三次贝塞尔曲线采样、MMD 单轴膝盖 CCD-IK、防扭曲前臂分摊与头发/裙摆二阶弹簧物理）：
+## 经典音乐与 MMD 舞蹈序列（均经骨骼/脚部 IK 严格审计，可通过「动画序列」面板下拉切换）
+全部骨骼动画均由 `scripts/tools/import_vmd_to_gltf.py` 从公开 `.vmd` 动作数据解析转换（含 `--audit-only` 骨骼与表情预检、三次贝塞尔曲线采样、MMD 单轴膝盖 CCD-IK、防扭曲前臂分摊与头发/裙摆二阶弹簧物理）：
 1. **《极乐净土 / Gokuraku Jodo》**（`ClipIndex 0`，`218.50s`）
    - 歌曲：【GARNiDELiA】極楽浄土（[`sm28709142`](https://www.nicovideo.jp/watch/sm28709142)）
    - 动作：**yurie**（[`sm29180863`](https://www.nicovideo.jp/watch/sm29180863)），来源包 `v-idol/vidol-dance-gokuraku`
-2. **《叮叮当当》乘风2023**（`ClipIndex 1`，`35.40s`）
-   - 歌曲：《叮叮当当》乘风2023 一公演出（`BV1E24y1K7rj`）
-   - 动作：**mars_official**，来源包 `v-idol/vidol-dance-dingdingdangdhang`
-3. **《开心摇 / Happy Shake》**（`ClipIndex 2`，`90.50s` 循环）
-   - 动作与音频：**妮谷丹**（`BV19N411n7gG`），来源包 `v-idol/vidol-dance-sample`
-4. **《Last Surprise (✰Taku Takahashi Remix)》**（`ClipIndex 3`，`209.70s`）
-   - 歌曲：Atlus《女神异闻录 5》星夜热舞插曲
-   - 动作转化：**Seto** / 原始动画 Atlus，来源包 `v-idol/vidol-dance-last-surprise`
+   - 骨骼匹配：`49/50`（核心 `16/16`，`両目` 544 键，表情 Morph `7/7` 已匹配）
+2. **《Lamb.》**（`ClipIndex 1`，`238.10s`）
+   - 歌曲：GARNiDELiA《Lamb.》
+   - 动作：**yurie**（[`sm22498017`](https://www.nicovideo.jp/watch/sm22498017)），来源包 `Nankawa-Chie/lite3d-remake`
+   - 骨骼匹配：`49/49`（**0 缺失**，核心 `16/16`，`両目` 443 键，表情 Morph `7/11` 已匹配）
+3. **《WAVEFILE》**（`ClipIndex 2`，`95.40s`）
+   - 歌曲：ラマーズP / LamazeP《WAVEFILE》（[`sm11938255`](https://www.nicovideo.jp/watch/sm11938255)）
+   - 动作：**hino**（[`sm13147122`](https://www.nicovideo.jp/watch/sm13147122)），来源包 Three.js 官方 MMD 示例（`wavefile_v2.vmd`，音频精确前置 `5.333s` 对齐）
+   - 骨骼匹配：`60/90`（缺失的 30 根均为初音专属领带/发束/袖口，躯干/四肢/30 指全匹配，`両目` 117 键，表情 Morph `9/10` 已匹配）
+
+> 注：UnicornEngine 当前实时驱动骨骼（含眼球 `両目/左目/右目` 视线跟踪），GPU 顶点 MorphTarget / BlendShape 面部表情蒙皮尚未接入运行时，因此角色面部保持默认精致状态不产生畸变。
 
 ## 场景环境
-- 洛天依星光演唱会场馆（`Assets/LuoTianyiConcertStage.gltf`）及程序化 PBR / LED 自发光贴图由 `scripts/tools/generate_concert_stage.py` 原创生成，包含弧形主 LED 大屏、侧翼 LED 屏、三层霓虹光环拱门、桁架灯光矩阵、线阵列音响与天依蓝应援棒海洋。
+- 洛天依星光演唱会场馆（`Assets/LuoTianyiConcertStage.gltf`）及程序化 PBR / LED 自发光贴图由 `scripts/tools/generate_concert_stage.py` 原创生成。

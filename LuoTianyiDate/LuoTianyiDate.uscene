@@ -298,10 +298,9 @@
             { "Name": "Song", "Value": 0.0, "MinValue": 0.0, "MaxValue": 3.0 }
           ],
           "States": [
-            { "Name": "极乐净土 (3:38)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 80.0] },
-            { "Name": "叮叮当当 (0:35)", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 80.0] },
-            { "Name": "开心摇 (1:30)", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 200.0] },
-            { "Name": "Last Surprise (3:30)", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 200.0] }
+            { "Name": "极乐净土 (3:38)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 100.0] },
+            { "Name": "Lamb. (3:58)", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 100.0] },
+            { "Name": "WAVEFILE (1:35)", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [540.0, 100.0] }
           ],
           "Transitions": []
         }
@@ -386,9 +385,9 @@
       ]
     },
     {
-      "Name": "《叮叮当当》乘风舞台",
-      "BgmRelativePath": "Assets/BGM_DingDing.mp3",
-      "Duration": 35.40,
+      "Name": "《Lamb.》经典舞台",
+      "BgmRelativePath": "Assets/BGM_Lamb.mp3",
+      "Duration": 238.10,
       "PlaybackRate": 1.0,
       "bLoop": true,
       "bPlaying": true,
@@ -401,7 +400,7 @@
           "Sections": [
             {
               "StartTime": 0.0,
-              "EndTime": 35.40,
+              "EndTime": 238.10,
               "ClipIndex": 1,
               "PlayRate": 1.0,
               "bLoop": true,
@@ -412,9 +411,9 @@
       ]
     },
     {
-      "Name": "《开心摇》元气舞台",
-      "BgmRelativePath": "Assets/BGM_HappyShake.mp3",
-      "Duration": 90.50,
+      "Name": "《WAVEFILE》经典舞台",
+      "BgmRelativePath": "Assets/BGM_Wavefile.mp3",
+      "Duration": 95.40,
       "PlaybackRate": 1.0,
       "bLoop": true,
       "bPlaying": true,
@@ -427,34 +426,8 @@
           "Sections": [
             {
               "StartTime": 0.0,
-              "EndTime": 90.50,
+              "EndTime": 95.40,
               "ClipIndex": 2,
-              "PlayRate": 1.0,
-              "bLoop": true,
-              "StartOffset": 0.0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "Name": "《Last Surprise》爵士舞台",
-      "BgmRelativePath": "Assets/BGM_LastSurprise.mp3",
-      "Duration": 209.70,
-      "PlaybackRate": 1.0,
-      "bLoop": true,
-      "bPlaying": true,
-      "Tracks": [],
-      "SkeletalTracks": [
-        {
-          "TargetNodeId": 15,
-          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
-          "bEnabled": true,
-          "Sections": [
-            {
-              "StartTime": 0.0,
-              "EndTime": 209.70,
-              "ClipIndex": 3,
               "PlayRate": 1.0,
               "bLoop": true,
               "StartOffset": 0.0
