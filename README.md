@@ -23,6 +23,7 @@ UnicornEngine 测试场景资产仓库，采用 **“单场景独立分支 + mai
 | :--- | :--- | :--- |
 | Sponza | sponza | Khronos PBR Sponza 经典测试场景（含默认光源、大气云、粒子、公告牌、贴花、半透明、骨骼守卫与蕨类植被） |
 | CornellBox | cornell-box | McGuire Archive Cornell Box 经典 GI/颜色溢出/软阴影测试场景（含 Original/Mirror/Sphere/Water 等变体） |
+| LuoTianyiDate | luo-tianyi-date | 与洛天依约会的一天（默认展示场景：暮色樱花湖畔咖啡露台 + Tda式洛天依三月雨常服 163 根骨骼完整动画、4 段约会序列、ReSTIR GI/体积云/半透明/落樱粒子全特性展示） |
 
 ## 超大型测试场景（百度网盘托管）
 
