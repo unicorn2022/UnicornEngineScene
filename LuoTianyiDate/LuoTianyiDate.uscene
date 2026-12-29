@@ -298,17 +298,9 @@
             { "Name": "Mood", "Value": 0.0, "MinValue": 0.0, "MaxValue": 100.0 }
           ],
           "States": [
-            { "Name": "初遇漫步", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [60.0, 80.0] },
-            { "Name": "奔跑向风", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [270.0, 80.0] },
-            { "Name": "翼展回旋", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [480.0, 80.0] },
-            { "Name": "指天终章", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [270.0, 220.0] }
+            { "Name": "风之子 · 完整舞台 (3:14)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [180.0, 120.0] }
           ],
-          "Transitions": [
-            { "FromState": 0, "ToState": 1, "ParamName": "Mood", "Op": "Greater", "Threshold": 25.0, "BlendDuration": 0.45 },
-            { "FromState": 1, "ToState": 0, "ParamName": "Mood", "Op": "LessEqual", "Threshold": 25.0, "BlendDuration": 0.45 },
-            { "FromState": 1, "ToState": 2, "ParamName": "Mood", "Op": "Greater", "Threshold": 55.0, "BlendDuration": 0.45 },
-            { "FromState": 2, "ToState": 3, "ParamName": "Mood", "Op": "Greater", "Threshold": 80.0, "BlendDuration": 0.45 }
-          ]
+          "Transitions": []
         }
       }
     },
@@ -421,8 +413,8 @@
     }
   ],
   "AnimationSequence": {
-    "Name": "与洛天依约会的一天 · 《风之子》舞蹈序列",
-    "Duration": 52.60,
+    "Name": "与洛天依约会的一天 · 《风之子》完整舞台 (3:14)",
+    "Duration": 194.20,
     "PlaybackRate": 1.0,
     "bLoop": true,
     "bPlaying": true,
@@ -435,32 +427,8 @@
         "Sections": [
           {
             "StartTime": 0.0,
-            "EndTime": 13.60,
+            "EndTime": 194.20,
             "ClipIndex": 0,
-            "PlayRate": 1.0,
-            "bLoop": true,
-            "StartOffset": 0.0
-          },
-          {
-            "StartTime": 13.15,
-            "EndTime": 26.75,
-            "ClipIndex": 1,
-            "PlayRate": 1.0,
-            "bLoop": true,
-            "StartOffset": 0.0
-          },
-          {
-            "StartTime": 26.30,
-            "EndTime": 39.90,
-            "ClipIndex": 2,
-            "PlayRate": 1.0,
-            "bLoop": true,
-            "StartOffset": 0.0
-          },
-          {
-            "StartTime": 39.45,
-            "EndTime": 52.60,
-            "ClipIndex": 3,
             "PlayRate": 1.0,
             "bLoop": true,
             "StartOffset": 0.0
