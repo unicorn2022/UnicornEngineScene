@@ -2,32 +2,33 @@
   "SceneVersion": 1,
   "Name": "LuoTianyiDate",
   "ModelRelativePath": "Assets/LuoTianyiDateEnv.gltf",
+  "BgmRelativePath": "Assets/BGM_FengZhiZi.mp3",
   "RequestedInstances": 1,
   "RequestedLights": 6,
   "PointLightIntensityScale": 1.0,
   "bEnablePointLights": true,
   "Camera": {
     "Position": [
-      -278.0,
-      -58.0,
-      128.0
+      -315.0,
+      -62.0,
+      132.0
     ],
-    "YawDeg": 15.8,
-    "PitchDeg": -3.2,
-    "FovDeg": 44.0,
+    "YawDeg": 13.5,
+    "PitchDeg": -4.2,
+    "FovDeg": 45.0,
     "NearZ": 10.0,
     "FarZ": 18000.0,
     "MoveSpeed": 300.0
   },
   "DefaultCamera": {
     "Position": [
-      -278.0,
-      -58.0,
-      128.0
+      -315.0,
+      -62.0,
+      132.0
     ],
-    "YawDeg": 15.8,
-    "PitchDeg": -3.2,
-    "FovDeg": 44.0,
+    "YawDeg": 13.5,
+    "PitchDeg": -4.2,
+    "FovDeg": 45.0,
     "NearZ": 10.0,
     "FarZ": 18000.0,
     "MoveSpeed": 300.0
@@ -41,8 +42,8 @@
       "bEnabled": true,
       "bRemovable": false,
       "Transform": {
-        "Position": [-278.0, -58.0, 128.0],
-        "Rotation": [-3.2, 15.8, 0.0],
+        "Position": [-315.0, -62.0, 132.0],
+        "Rotation": [-4.2, 13.5, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {}
@@ -274,12 +275,12 @@
     {
       "Id": 15,
       "ParentId": 14,
-      "Name": "洛天依 · 三月雨常服 (骨骼动画)",
+      "Name": "洛天依 · 流光协奏 (风之子舞蹈)",
       "Type": "SkeletalMesh",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [0.0, 0.0, 0.0],
+        "Position": [0.0, -24.0, 0.0],
         "Rotation": [0.0, -14.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
@@ -287,9 +288,9 @@
         "SkelModelRelativePath": "Assets/LuoTianyi.gltf",
         "SkelColor": [1.0, 1.0, 1.0],
         "SkelMetallic": 0.0,
-        "SkelRoughness": 0.55,
+        "SkelRoughness": 0.50,
         "SkelAnimSpeed": 1.0,
-        "SkelClipIndex": 1,
+        "SkelClipIndex": 0,
         "SkelAnimMode": "Sequencer",
         "SkelStateMachine": {
           "EntryState": 0,
@@ -297,16 +298,16 @@
             { "Name": "Mood", "Value": 0.0, "MinValue": 0.0, "MaxValue": 100.0 }
           ],
           "States": [
-            { "Name": "约会待机", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [60.0, 80.0] },
-            { "Name": "挥手致意", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [270.0, 80.0] },
-            { "Name": "开心转圈", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [480.0, 80.0] },
-            { "Name": "甜蜜比心", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [270.0, 220.0] }
+            { "Name": "出发招手", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [60.0, 80.0] },
+            { "Name": "张臂迎风", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [270.0, 80.0] },
+            { "Name": "流光旋转", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [480.0, 80.0] },
+            { "Name": "副歌奔赴", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [270.0, 220.0] }
           ],
           "Transitions": [
-            { "FromState": 0, "ToState": 1, "ParamName": "Mood", "Op": "Greater", "Threshold": 25.0, "BlendDuration": 0.40 },
-            { "FromState": 1, "ToState": 0, "ParamName": "Mood", "Op": "LessEqual", "Threshold": 25.0, "BlendDuration": 0.40 },
-            { "FromState": 1, "ToState": 2, "ParamName": "Mood", "Op": "Greater", "Threshold": 55.0, "BlendDuration": 0.40 },
-            { "FromState": 2, "ToState": 3, "ParamName": "Mood", "Op": "Greater", "Threshold": 80.0, "BlendDuration": 0.40 }
+            { "FromState": 0, "ToState": 1, "ParamName": "Mood", "Op": "Greater", "Threshold": 25.0, "BlendDuration": 0.45 },
+            { "FromState": 1, "ToState": 0, "ParamName": "Mood", "Op": "LessEqual", "Threshold": 25.0, "BlendDuration": 0.45 },
+            { "FromState": 1, "ToState": 2, "ParamName": "Mood", "Op": "Greater", "Threshold": 55.0, "BlendDuration": 0.45 },
+            { "FromState": 2, "ToState": 3, "ParamName": "Mood", "Op": "Greater", "Threshold": 80.0, "BlendDuration": 0.45 }
           ]
         }
       }
@@ -420,8 +421,8 @@
     }
   ],
   "AnimationSequence": {
-    "Name": "与洛天依约会的一天 · 默认动画序列",
-    "Duration": 16.0,
+    "Name": "与洛天依约会的一天 · 《风之子》舞蹈序列",
+    "Duration": 26.32,
     "PlaybackRate": 1.0,
     "bLoop": true,
     "bPlaying": true,
@@ -429,36 +430,36 @@
     "SkeletalTracks": [
       {
         "TargetNodeId": 15,
-        "CachedNodeName": "洛天依 · 三月雨常服 (骨骼动画)",
+        "CachedNodeName": "洛天依 · 流光协奏 (风之子舞蹈)",
         "bEnabled": true,
         "Sections": [
           {
             "StartTime": 0.0,
-            "EndTime": 4.2,
-            "ClipIndex": 1,
-            "PlayRate": 1.0,
-            "bLoop": true,
-            "StartOffset": 0.0
-          },
-          {
-            "StartTime": 3.7,
-            "EndTime": 8.3,
+            "EndTime": 7.0,
             "ClipIndex": 0,
             "PlayRate": 1.0,
             "bLoop": true,
             "StartOffset": 0.0
           },
           {
-            "StartTime": 7.8,
-            "EndTime": 12.4,
+            "StartTime": 6.5,
+            "EndTime": 13.5,
+            "ClipIndex": 1,
+            "PlayRate": 1.0,
+            "bLoop": true,
+            "StartOffset": 0.0
+          },
+          {
+            "StartTime": 13.0,
+            "EndTime": 20.0,
             "ClipIndex": 2,
             "PlayRate": 1.0,
             "bLoop": true,
             "StartOffset": 0.0
           },
           {
-            "StartTime": 11.9,
-            "EndTime": 16.0,
+            "StartTime": 19.5,
+            "EndTime": 26.32,
             "ClipIndex": 3,
             "PlayRate": 1.0,
             "bLoop": true,
