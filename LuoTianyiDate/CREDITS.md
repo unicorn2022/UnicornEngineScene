@@ -14,7 +14,7 @@
   - 作曲 / 编曲：瞿子千
   - 作词：温莨
   - 调教：哈士奇P
-- **骨骼舞蹈动画**：参考《风之子》（~73 BPM）编排的 4 段循环舞台舞蹈序列（`WindChild_IntroWave`、`WindChild_EmbraceWind`、`WindChild_StarTwirl`、`WindChild_ChorusReach`）。
+- **骨骼舞蹈动画**：基于《风之子》（73.53 BPM / 双倍拍 147.06 BPM）音频节拍编排的 194.25s 完整单轨 12 段舞台抒情偶像编舞（`WindChild_FullPerformance`，由 `scripts/tools/generate_luotianyi_dance.py` 生成，含双骨解析 IK、防扭曲前臂分摊、8 种偶像手型、转圈留头与头发/裙摆二阶弹簧物理）。
 
 ## 场景环境
 - 暮色樱花湖畔咖啡露台（`Assets/LuoTianyiDateEnv.gltf`）及程序化 PBR 贴图为 UnicornEngine 演示场景原创构建。
