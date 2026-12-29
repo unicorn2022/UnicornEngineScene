@@ -1,7 +1,7 @@
 {
   "SceneVersion": 1,
   "Name": "LuoTianyiDate",
-  "ModelRelativePath": "Assets/LuoTianyiDateEnv.gltf",
+  "ModelRelativePath": "Assets/LuoTianyiConcertStage.gltf",
   "BgmRelativePath": "Assets/BGM_GokurakuJodo.mp3",
   "RequestedInstances": 1,
   "RequestedLights": 6,
@@ -9,26 +9,26 @@
   "bEnablePointLights": true,
   "Camera": {
     "Position": [
-      -315.0,
-      -62.0,
-      132.0
+      -425.0,
+      0.0,
+      152.0
     ],
-    "YawDeg": 13.5,
+    "YawDeg": 0.0,
     "PitchDeg": -4.2,
-    "FovDeg": 45.0,
+    "FovDeg": 48.0,
     "NearZ": 10.0,
     "FarZ": 18000.0,
     "MoveSpeed": 300.0
   },
   "DefaultCamera": {
     "Position": [
-      -315.0,
-      -62.0,
-      132.0
+      -425.0,
+      0.0,
+      152.0
     ],
-    "YawDeg": 13.5,
+    "YawDeg": 0.0,
     "PitchDeg": -4.2,
-    "FovDeg": 45.0,
+    "FovDeg": 48.0,
     "NearZ": 10.0,
     "FarZ": 18000.0,
     "MoveSpeed": 300.0
@@ -42,8 +42,8 @@
       "bEnabled": true,
       "bRemovable": false,
       "Transform": {
-        "Position": [-315.0, -62.0, 132.0],
-        "Rotation": [-4.2, 13.5, 0.0],
+        "Position": [-425.0, 0.0, 152.0],
+        "Rotation": [-4.2, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {}
@@ -65,7 +65,7 @@
     {
       "Id": 3,
       "ParentId": 0,
-      "Name": "暮色晚霞与体积云",
+      "Name": "星空夜幕与场馆氛围",
       "Type": "SkyAtmosphere",
       "bEnabled": true,
       "bRemovable": true,
@@ -75,10 +75,10 @@
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "CloudCoverage": 0.44,
-        "CloudDensity": 0.80,
-        "WindSpeed": 0.75,
-        "AerialFogDensity": 0.000028
+        "CloudCoverage": 0.18,
+        "CloudDensity": 0.35,
+        "WindSpeed": 0.45,
+        "AerialFogDensity": 0.000018
       }
     },
     {
@@ -98,132 +98,132 @@
     {
       "Id": 5,
       "ParentId": 4,
-      "Name": "夕阳主方向光",
+      "Name": "场馆冷蓝轮廓方向光",
       "Type": "DirectionalLight",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [200.0, -300.0, 500.0],
-        "Rotation": [-18.0, 56.0, 0.0],
+        "Position": [240.0, -260.0, 520.0],
+        "Rotation": [-28.0, 42.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "LightColor": [1.0, 0.78, 0.56],
-        "LightIntensity": 2.45,
+        "LightColor": [0.42, 0.62, 1.0],
+        "LightIntensity": 0.48,
         "bCastShadow": true
       }
     },
     {
       "Id": 6,
       "ParentId": 4,
-      "Name": "餐桌烛灯",
+      "Name": "主追光灯",
       "Type": "PointLight",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [26.0, 98.0, 96.0],
+        "Position": [-240.0, -100.0, 340.0],
         "Rotation": [0.0, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "LightColor": [1.0, 0.72, 0.36],
-        "LightIntensity": 1.85,
-        "LightRadius": 380.0,
+        "LightColor": [1.0, 0.96, 0.92],
+        "LightIntensity": 2.8,
+        "LightRadius": 900.0,
         "bCastShadow": true
       }
     },
     {
       "Id": 7,
       "ParentId": 4,
-      "Name": "咖啡屋门廊暖灯",
+      "Name": "舞台天依蓝左灯",
       "Type": "PointLight",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [95.0, 260.0, 240.0],
+        "Position": [-40.0, -320.0, 290.0],
         "Rotation": [0.0, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "LightColor": [1.0, 0.76, 0.44],
-        "LightIntensity": 1.9,
-        "LightRadius": 650.0,
+        "LightColor": [0.28, 0.80, 1.0],
+        "LightIntensity": 2.6,
+        "LightRadius": 950.0,
         "bCastShadow": true
       }
     },
     {
       "Id": 8,
       "ParentId": 4,
-      "Name": "露台串灯主暖光",
+      "Name": "舞台星光紫右灯",
       "Type": "PointLight",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [-40.0, 30.0, 275.0],
+        "Position": [-40.0, 320.0, 290.0],
         "Rotation": [0.0, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "LightColor": [1.0, 0.82, 0.56],
-        "LightIntensity": 1.4,
-        "LightRadius": 780.0,
-        "bCastShadow": false
+        "LightColor": [0.92, 0.40, 1.0],
+        "LightIntensity": 2.4,
+        "LightRadius": 950.0,
+        "bCastShadow": true
       }
     },
     {
       "Id": 9,
       "ParentId": 4,
-      "Name": "湖畔复古路灯",
+      "Name": "主屏天依蓝轮廓光",
       "Type": "PointLight",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [475.0, -160.0, 165.0],
+        "Position": [260.0, 0.0, 220.0],
         "Rotation": [0.0, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "LightColor": [1.0, 0.78, 0.46],
-        "LightIntensity": 2.6,
-        "LightRadius": 650.0,
-        "bCastShadow": true
+        "LightColor": [0.35, 0.85, 1.0],
+        "LightIntensity": 2.8,
+        "LightRadius": 950.0,
+        "bCastShadow": false
       }
     },
     {
       "Id": 10,
       "ParentId": 4,
-      "Name": "天依轮廓柔光",
+      "Name": "顶棚暖金洗光",
       "Type": "PointLight",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [-120.0, -145.0, 175.0],
+        "Position": [30.0, 0.0, 460.0],
         "Rotation": [0.0, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "LightColor": [0.76, 0.90, 1.0],
-        "LightIntensity": 0.95,
-        "LightRadius": 480.0,
+        "LightColor": [1.0, 0.84, 0.56],
+        "LightIntensity": 1.7,
+        "LightRadius": 1000.0,
         "bCastShadow": false
       }
     },
     {
       "Id": 11,
       "ParentId": 4,
-      "Name": "樱花树下暖光",
+      "Name": "台前应援海补光",
       "Type": "PointLight",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [180.0, -155.0, 210.0],
+        "Position": [-460.0, 0.0, 95.0],
         "Rotation": [0.0, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "LightColor": [1.0, 0.80, 0.82],
-        "LightIntensity": 1.9,
-        "LightRadius": 600.0,
+        "LightColor": [0.28, 0.76, 1.0],
+        "LightIntensity": 1.3,
+        "LightRadius": 900.0,
         "bCastShadow": false
       }
     },
@@ -244,7 +244,7 @@
     {
       "Id": 13,
       "ParentId": 12,
-      "Name": "LuoTianyiDateEnv_0",
+      "Name": "LuoTianyiConcertStage_0",
       "Type": "StaticMesh",
       "bEnabled": true,
       "bRemovable": false,
@@ -261,7 +261,7 @@
     {
       "Id": 14,
       "ParentId": 0,
-      "Name": "特效与公告牌",
+      "Name": "特效与角色",
       "Type": "Folder",
       "bEnabled": true,
       "bRemovable": false,
@@ -275,30 +275,33 @@
     {
       "Id": 15,
       "ParentId": 14,
-      "Name": "洛天依 · 流光协奏 (极乐净土)",
+      "Name": "洛天依 · 流光协奏 (演唱会舞台)",
       "Type": "SkeletalMesh",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [0.0, -24.0, 0.0],
-        "Rotation": [0.0, -14.0, 0.0],
+        "Position": [0.0, 0.0, 0.0],
+        "Rotation": [0.0, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
         "SkelModelRelativePath": "Assets/LuoTianyi.gltf",
         "SkelColor": [1.0, 1.0, 1.0],
         "SkelMetallic": 0.0,
-        "SkelRoughness": 0.50,
+        "SkelRoughness": 0.48,
         "SkelAnimSpeed": 1.0,
         "SkelClipIndex": 0,
         "SkelAnimMode": "Sequencer",
         "SkelStateMachine": {
           "EntryState": 0,
           "FloatParams": [
-            { "Name": "Mood", "Value": 0.0, "MinValue": 0.0, "MaxValue": 100.0 }
+            { "Name": "Song", "Value": 0.0, "MinValue": 0.0, "MaxValue": 3.0 }
           ],
           "States": [
-            { "Name": "极乐净土 · 完整舞台 (3:38)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [180.0, 120.0] }
+            { "Name": "极乐净土 (3:38)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 80.0] },
+            { "Name": "叮叮当当 (0:35)", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 80.0] },
+            { "Name": "开心摇 (1:30)", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 200.0] },
+            { "Name": "Last Surprise (3:30)", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 200.0] }
           ],
           "Transitions": []
         }
@@ -307,114 +310,32 @@
     {
       "Id": 16,
       "ParentId": 14,
-      "Name": "落樱花瓣与晚风微光",
+      "Name": "舞台流光星屑与荧光花瓣",
       "Type": "ParticleEmitter",
       "bEnabled": true,
       "bRemovable": true,
       "Transform": {
-        "Position": [120.0, -40.0, 195.0],
+        "Position": [0.0, 0.0, 240.0],
         "Rotation": [0.0, 0.0, 0.0],
         "Scale": [1.0, 1.0, 1.0]
       },
       "Payload": {
-        "ParticleSpawnExtent": [380.0, 360.0, 190.0],
-        "ParticleColorA": [1.0, 0.72, 0.84],
-        "ParticleColorB": [1.0, 0.90, 0.62],
-        "ParticleCount": 360,
-        "ParticleEmission": 0.9,
-        "ParticleSizeScale": 0.52,
-        "ParticleSimSpeed": 0.58,
+        "ParticleSpawnExtent": [480.0, 520.0, 280.0],
+        "ParticleColorA": [0.40, 0.85, 1.0],
+        "ParticleColorB": [1.0, 0.86, 0.48],
+        "ParticleCount": 420,
+        "ParticleEmission": 1.0,
+        "ParticleSizeScale": 0.46,
+        "ParticleSimSpeed": 0.62,
         "ParticleSoftFadeCm": 30.0
-      }
-    },
-    {
-      "Id": 17,
-      "ParentId": 14,
-      "Name": "天依蓝音符水晶球",
-      "Type": "TranslucentMesh",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [38.0, 82.0, 83.0],
-        "Rotation": [0.0, 0.0, 0.0],
-        "Scale": [0.22, 0.22, 0.22]
-      },
-      "Payload": {
-        "TranslucentColor": [0.40, 0.82, 1.0],
-        "TranslucentOpacity": 0.44,
-        "TranslucentRoughness": 0.05,
-        "TranslucentIOR": 1.48,
-        "TranslucentEmissive": 0.45,
-        "TranslucentShape": 0
-      }
-    },
-    {
-      "Id": 18,
-      "ParentId": 14,
-      "Name": "露台花池蕨类_左",
-      "Type": "Vegetation",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [385.0, -395.0, 48.0],
-        "Rotation": [0.0, 20.0, 0.0],
-        "Scale": [0.95, 0.95, 0.95]
-      },
-      "Payload": {
-        "VegBaseColor": [0.16, 0.36, 0.14],
-        "VegTipColor": [0.46, 0.72, 0.24],
-        "VegWindStrength": 10.0,
-        "VegWindSpeed": 1.4,
-        "VegRoughness": 0.50
-      }
-    },
-    {
-      "Id": 19,
-      "ParentId": 14,
-      "Name": "露台花池蕨类_右",
-      "Type": "Vegetation",
-      "bEnabled": true,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [395.0, 275.0, 48.0],
-        "Rotation": [0.0, -35.0, 0.0],
-        "Scale": [1.0, 1.0, 1.0]
-      },
-      "Payload": {
-        "VegBaseColor": [0.14, 0.34, 0.13],
-        "VegTipColor": [0.42, 0.68, 0.22],
-        "VegWindStrength": 10.0,
-        "VegWindSpeed": 1.5,
-        "VegRoughness": 0.50
-      }
-    },
-    {
-      "Id": 20,
-      "ParentId": 14,
-      "Name": "露台樱花印记贴花",
-      "Type": "Decal",
-      "bEnabled": false,
-      "bRemovable": true,
-      "Transform": {
-        "Position": [-65.0, -35.0, 2.0],
-        "Rotation": [0.0, 15.0, 0.0],
-        "Scale": [1.0, 1.0, 1.0]
-      },
-      "Payload": {
-        "DecalHalfExtents": [75.0, 75.0, 25.0],
-        "DecalColor": [1.0, 0.78, 0.86],
-        "DecalOpacity": 0.42,
-        "DecalRoughness": 0.35,
-        "DecalMetallic": 0.05,
-        "DecalStyle": 0,
-        "DecalBlendMode": 0,
-        "DecalSortOrder": 0
       }
     }
   ],
+  "ActiveSequenceIndex": 0,
   "AnimationSequence": {
-    "Name": "与洛天依约会的一天 · 《极乐净土》完整舞台 (3:38)",
-    "Duration": 218.10,
+    "Name": "《极乐净土》完整舞台",
+    "BgmRelativePath": "Assets/BGM_GokurakuJodo.mp3",
+    "Duration": 218.50,
     "PlaybackRate": 1.0,
     "bLoop": true,
     "bPlaying": true,
@@ -422,12 +343,12 @@
     "SkeletalTracks": [
       {
         "TargetNodeId": 15,
-        "CachedNodeName": "洛天依 · 流光协奏 (极乐净土)",
+        "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
         "bEnabled": true,
         "Sections": [
           {
             "StartTime": 0.0,
-            "EndTime": 218.10,
+            "EndTime": 218.50,
             "ClipIndex": 0,
             "PlayRate": 1.0,
             "bLoop": true,
@@ -436,5 +357,111 @@
         ]
       }
     ]
-  }
+  },
+  "AnimationSequences": [
+    {
+      "Name": "《极乐净土》完整舞台",
+      "BgmRelativePath": "Assets/BGM_GokurakuJodo.mp3",
+      "Duration": 218.50,
+      "PlaybackRate": 1.0,
+      "bLoop": true,
+      "bPlaying": true,
+      "Tracks": [],
+      "SkeletalTracks": [
+        {
+          "TargetNodeId": 15,
+          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
+          "bEnabled": true,
+          "Sections": [
+            {
+              "StartTime": 0.0,
+              "EndTime": 218.50,
+              "ClipIndex": 0,
+              "PlayRate": 1.0,
+              "bLoop": true,
+              "StartOffset": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "《叮叮当当》乘风舞台",
+      "BgmRelativePath": "Assets/BGM_DingDing.mp3",
+      "Duration": 35.40,
+      "PlaybackRate": 1.0,
+      "bLoop": true,
+      "bPlaying": true,
+      "Tracks": [],
+      "SkeletalTracks": [
+        {
+          "TargetNodeId": 15,
+          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
+          "bEnabled": true,
+          "Sections": [
+            {
+              "StartTime": 0.0,
+              "EndTime": 35.40,
+              "ClipIndex": 1,
+              "PlayRate": 1.0,
+              "bLoop": true,
+              "StartOffset": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "《开心摇》元气舞台",
+      "BgmRelativePath": "Assets/BGM_HappyShake.mp3",
+      "Duration": 90.50,
+      "PlaybackRate": 1.0,
+      "bLoop": true,
+      "bPlaying": true,
+      "Tracks": [],
+      "SkeletalTracks": [
+        {
+          "TargetNodeId": 15,
+          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
+          "bEnabled": true,
+          "Sections": [
+            {
+              "StartTime": 0.0,
+              "EndTime": 90.50,
+              "ClipIndex": 2,
+              "PlayRate": 1.0,
+              "bLoop": true,
+              "StartOffset": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "《Last Surprise》爵士舞台",
+      "BgmRelativePath": "Assets/BGM_LastSurprise.mp3",
+      "Duration": 209.70,
+      "PlaybackRate": 1.0,
+      "bLoop": true,
+      "bPlaying": true,
+      "Tracks": [],
+      "SkeletalTracks": [
+        {
+          "TargetNodeId": 15,
+          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
+          "bEnabled": true,
+          "Sections": [
+            {
+              "StartTime": 0.0,
+              "EndTime": 209.70,
+              "ClipIndex": 3,
+              "PlayRate": 1.0,
+              "bLoop": true,
+              "StartOffset": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
