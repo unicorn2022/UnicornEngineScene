@@ -301,8 +301,8 @@
             { "Name": "极乐净土 (3:38)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 100.0] },
             { "Name": "Lamb. (3:58)", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 100.0] },
             { "Name": "霜雪千年 (4:01)", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [540.0, 100.0] },
-            { "Name": "广寒宫 (3:47)", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 220.0] },
-            { "Name": "桃源恋歌 (3:53)", "ClipIndex": 4, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 220.0] }
+            { "Name": "广寒宫 (3:33)", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 220.0] },
+            { "Name": "桃源恋歌 (3:54)", "ClipIndex": 4, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 220.0] }
           ],
           "Transitions": []
         }
@@ -441,7 +441,7 @@
     {
       "Name": "《广寒宫》完整国风",
       "BgmRelativePath": "Assets/BGM_GuangHanGong.mp3",
-      "Duration": 226.90,
+      "Duration": 212.95,
       "PlaybackRate": 1.0,
       "bLoop": true,
       "bPlaying": true,
@@ -454,7 +454,7 @@
           "Sections": [
             {
               "StartTime": 0.0,
-              "EndTime": 226.90,
+              "EndTime": 212.95,
               "ClipIndex": 3,
               "PlayRate": 1.0,
               "bLoop": true,
@@ -467,7 +467,7 @@
     {
       "Name": "《桃源恋歌》经典舞台",
       "BgmRelativePath": "Assets/BGM_TogenRenka.mp3",
-      "Duration": 232.70,
+      "Duration": 234.10,
       "PlaybackRate": 1.0,
       "bLoop": true,
       "bPlaying": true,
@@ -480,7 +480,7 @@
           "Sections": [
             {
               "StartTime": 0.0,
-              "EndTime": 232.70,
+              "EndTime": 234.10,
               "ClipIndex": 4,
               "PlayRate": 1.0,
               "bLoop": true,
