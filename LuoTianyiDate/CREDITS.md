@@ -19,6 +19,10 @@
    - 歌曲：GARNiDELiA《Lamb.》
    - 动作：**yurie**（[`sm22498017`](https://www.nicovideo.jp/watch/sm22498017)），来源包 `Nankawa-Chie/lite3d-remake`
    - 骨骼匹配：`49/49`（**0 缺失**，核心 `16/16`，`両目` 443 键，表情 Morph `7/11` 已匹配）
+3. **《霜雪千年》**（`ClipIndex 2`，`241.30s`）
+   - 动作：**兰若_Ruo**，镜头：**鬼瞳**，口型：**Viero月城**，表情：`p1` **Sano_** / `p2` **微冷の世界**（使用 **P2** 轨道及随附兰若音源）
+   - 来源：模之屋（[`hoxWSTyVuuvp`](https://www.aplaybox.com/details/motion/hoxWSTyVuuvp)）
+   - 骨骼匹配：`51/51`（**0 缺失**，Direct-FK 腿部直通 + 单轴膝盖约束 + 平滑贴地防穿模，`手捩` 前臂防扭曲分摊，`両目` 409 键，表情 Morph `8/8` 已匹配）
 
 > 注：UnicornEngine 当前实时驱动骨骼（含眼球 `両目/左目/右目` 视线跟踪），GPU 顶点 MorphTarget / BlendShape 面部表情蒙皮尚未接入运行时，因此角色面部保持默认精致状态不产生畸变。
 
