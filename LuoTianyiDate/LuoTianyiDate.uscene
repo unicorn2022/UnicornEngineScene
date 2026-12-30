@@ -127,7 +127,7 @@
       },
       "Payload": {
         "LightColor": [1.0, 0.96, 0.92],
-        "LightIntensity": 2.8,
+        "LightIntensity": 3.2,
         "LightRadius": 900.0,
         "bCastShadow": true
       }
@@ -184,7 +184,7 @@
       },
       "Payload": {
         "LightColor": [0.35, 0.85, 1.0],
-        "LightIntensity": 2.8,
+        "LightIntensity": 1.4,
         "LightRadius": 950.0,
         "bCastShadow": false
       }
