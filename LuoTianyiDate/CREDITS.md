@@ -23,6 +23,15 @@
    - 动作：**兰若_Ruo**，镜头：**鬼瞳**，口型：**Viero月城**，表情：`p1` **Sano_** / `p2` **微冷の世界**（使用 **P2** 轨道及随附兰若音源）
    - 来源：模之屋（[`hoxWSTyVuuvp`](https://www.aplaybox.com/details/motion/hoxWSTyVuuvp)）
    - 骨骼匹配：`51/51`（**0 缺失**，Direct-FK 腿部直通 + 单轴膝盖约束 + 平滑贴地防穿模，`手捩` 前臂防扭曲分摊，`両目` 409 键，表情 Morph `8/8` 已匹配）
+4. **《广寒宫》**（`ClipIndex 3`，`226.90s`）
+   - 动作：**平未央** 拼接完整版（`广寒宫改8`），来源：模之屋（[`3QTmeZX4yBZw`](https://www.aplaybox.com/details/motion/3QTmeZX4yBZw)）
+   - 骨骼匹配：`53/53`（**0 缺失**，Direct-FK 腿部直通 + 单轴膝盖约束 + 平滑贴地防穿模，`両目` 572 键，表情 Morph `9/10` 已匹配）
+   - 音源：压缩包未附完整版音源，预留 `Assets/BGM_GuangHanGong.mp3`（切换时静音，补入后自动播放）
+5. **《桃源恋歌》**（`ClipIndex 4`，`232.70s`）
+   - 歌曲：GARNiDELiA《桃源恋歌》（[`sm31219241`](https://www.nicovideo.jp/watch/sm31219241)），原舞：みうめ・メイリア・217（[`sm31218942`](https://www.nicovideo.jp/watch/sm31218942)）
+   - 动作：**づなうじ** 改善版 · 足IK旋转0化（[`sm31522487`](https://www.nicovideo.jp/watch/sm31522487)），来源：模之屋（[`bMWgZ85ezbSE`](https://www.aplaybox.com/details/motion/bMWgZ85ezbSE)）
+   - 骨骼匹配：`51/51`（**0 缺失**，核心 `16/16`，`IK med=8.08mm`，`両目` 752 键，表情 Morph `6/6` 已匹配）
+   - 音源：压缩包未附音源，预留 `Assets/BGM_TogenRenka.mp3`（按作者 readme 说明前置 **62 帧 = 2.067s** 静音对拍）
 
 > 注：UnicornEngine 当前实时驱动骨骼（含眼球 `両目/左目/右目` 视线跟踪），GPU 顶点 MorphTarget / BlendShape 面部表情蒙皮尚未接入运行时，因此角色面部保持默认精致状态不产生畸变。
 
