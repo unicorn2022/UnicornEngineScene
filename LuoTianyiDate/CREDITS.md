@@ -32,6 +32,18 @@
    - 动作：**づなうじ** 改善版 · 足IK旋转0化（[`sm31522487`](https://www.nicovideo.jp/watch/sm31522487)），来源：模之屋（[`bMWgZ85ezbSE`](https://www.aplaybox.com/details/motion/bMWgZ85ezbSE)）
    - 骨骼匹配：`51/51`（**0 缺失**，核心 `16/16`，`IK med=8.08mm`，`両目` 752 键，表情 Morph `6/6` 已匹配）
    - 音源：`Assets/BGM_TogenRenka.mp3`（GARNiDELiA 官方上传原舞音源 [`BV1fx411e7Dr`](https://www.bilibili.com/video/BV1fx411e7Dr) / `sm31218942`，`234.12s`；实测起音 `2.10s`，与作者 readme 标注第 62 帧 `2.067s` 精准吻合，无需额外静音填充）
+6. **《花月成双》**（`ClipIndex 5`，`199.86s`）
+   - 动作：**泠鸢yousa、朽木素、兰若_Ruo**，表情/扇子：**AHKちゃん**，镜头：**GRE**，扇子模型：零式舞扇，编舞：**白小白**（[`BV1nU4y1Y7V4`](https://www.bilibili.com/video/BV1nU4y1Y7V4)），来源：模之屋（[`YczzKzDJBWbK`](https://www.aplaybox.com/details/motion/YczzKzDJBWbK)）
+   - 骨骼匹配：`70/70`（**0 缺失**，Direct-FK 腿部直通 + 单轴膝盖约束 + 平滑贴地防穿模，`両目` 405 键，表情 Morph `6/7` 已匹配）
+   - 音源：`Assets/BGM_HuaYueChengShuang.mp3`（随附音源：泠鸢、朽木素、魂喵喵翻唱版；作词：夏安兰，作曲：LS，原唱：三无Marblue，`199.86s`）
+7. **《千里邀月》**（`ClipIndex 6`，`163.03s`）
+   - 动作：**兰若_Ruo**，表情：**Sano_**，口型：**鬼瞳**，镜头：**予沉**（[`av92429713`](https://www.bilibili.com/video/av92429713)），来源：模之屋（[`jM2vx8dbS6Fd`](https://www.aplaybox.com/details/motion/jM2vx8dbS6Fd)）
+   - 骨骼匹配：`50/50`（**0 缺失**，Direct-FK 腿部直通 + 单轴膝盖约束 + 平滑贴地防穿模，`両目` 505 键，表情 Morph `9/10` 已匹配）
+   - 音源：`Assets/BGM_QianLiYaoYue.mp3`（随附兰若音源，裁去尾段 `5.2s` 静音后对齐 `163.03s`）
+8. **《牵丝戏》**（`ClipIndex 7`，`239.44s`）
+   - 动作配布：**帅气凌人的我**，来源：模之屋（[`DsufpABTuTGB`](https://www.aplaybox.com/details/motion/DsufpABTuTGB)）
+   - 骨骼匹配：核心 **`16/16`**（缺失 12 项均为零权重 `*先` 末端辅助骨），**`IK med=0.64mm`**，表情 Morph `8/8` 已匹配
+   - 音源：`Assets/BGM_QianSiXi.mp3`（随附音源：银临、Aki阿杰《牵丝戏》，`239.44s`）
 
 > 注：UnicornEngine 当前实时驱动骨骼（含眼球 `両目/左目/右目` 视线跟踪），GPU 顶点 MorphTarget / BlendShape 面部表情蒙皮尚未接入运行时，因此角色面部保持默认精致状态不产生畸变。
 

@@ -2,7 +2,7 @@
   "SceneVersion": 1,
   "Name": "LuoTianyiDate",
   "ModelRelativePath": "Assets/LuoTianyiConcertStage.gltf",
-  "BgmRelativePath": "Assets/BGM_ShuangXueQianNian.mp3",
+  "BgmRelativePath": "Assets/BGM_HuaYueChengShuang.mp3",
   "RequestedInstances": 1,
   "RequestedLights": 6,
   "PointLightIntensityScale": 1.0,
@@ -290,19 +290,22 @@
         "SkelMetallic": 0.0,
         "SkelRoughness": 0.48,
         "SkelAnimSpeed": 1.0,
-        "SkelClipIndex": 2,
+        "SkelClipIndex": 5,
         "SkelAnimMode": "Sequencer",
         "SkelStateMachine": {
           "EntryState": 0,
           "FloatParams": [
-            { "Name": "Song", "Value": 0.0, "MinValue": 0.0, "MaxValue": 5.0 }
+            { "Name": "Song", "Value": 0.0, "MinValue": 0.0, "MaxValue": 8.0 }
           ],
           "States": [
             { "Name": "极乐净土 (3:38)", "ClipIndex": 0, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 100.0] },
             { "Name": "Lamb. (3:58)", "ClipIndex": 1, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 100.0] },
             { "Name": "霜雪千年 (4:01)", "ClipIndex": 2, "PlayRate": 1.0, "bLoop": true, "EditorPos": [540.0, 100.0] },
             { "Name": "广寒宫 (3:33)", "ClipIndex": 3, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 220.0] },
-            { "Name": "桃源恋歌 (3:54)", "ClipIndex": 4, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 220.0] }
+            { "Name": "桃源恋歌 (3:54)", "ClipIndex": 4, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 220.0] },
+            { "Name": "花月成双 (3:20)", "ClipIndex": 5, "PlayRate": 1.0, "bLoop": true, "EditorPos": [540.0, 220.0] },
+            { "Name": "千里邀月 (2:43)", "ClipIndex": 6, "PlayRate": 1.0, "bLoop": true, "EditorPos": [140.0, 340.0] },
+            { "Name": "牵丝戏 (3:59)", "ClipIndex": 7, "PlayRate": 1.0, "bLoop": true, "EditorPos": [340.0, 340.0] }
           ],
           "Transitions": []
         }
@@ -332,11 +335,11 @@
       }
     }
   ],
-  "ActiveSequenceIndex": 2,
+  "ActiveSequenceIndex": 5,
   "AnimationSequence": {
-    "Name": "《霜雪千年》经典国风",
-    "BgmRelativePath": "Assets/BGM_ShuangXueQianNian.mp3",
-    "Duration": 241.30,
+    "Name": "《花月成双》经典国风",
+    "BgmRelativePath": "Assets/BGM_HuaYueChengShuang.mp3",
+    "Duration": 199.86,
     "PlaybackRate": 1.0,
     "bLoop": true,
     "bPlaying": true,
@@ -349,8 +352,8 @@
         "Sections": [
           {
             "StartTime": 0.0,
-            "EndTime": 241.30,
-            "ClipIndex": 2,
+            "EndTime": 199.86,
+            "ClipIndex": 5,
             "PlayRate": 1.0,
             "bLoop": true,
             "StartOffset": 0.0
@@ -482,6 +485,84 @@
               "StartTime": 0.0,
               "EndTime": 234.10,
               "ClipIndex": 4,
+              "PlayRate": 1.0,
+              "bLoop": true,
+              "StartOffset": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "《花月成双》经典国风",
+      "BgmRelativePath": "Assets/BGM_HuaYueChengShuang.mp3",
+      "Duration": 199.86,
+      "PlaybackRate": 1.0,
+      "bLoop": true,
+      "bPlaying": true,
+      "Tracks": [],
+      "SkeletalTracks": [
+        {
+          "TargetNodeId": 15,
+          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
+          "bEnabled": true,
+          "Sections": [
+            {
+              "StartTime": 0.0,
+              "EndTime": 199.86,
+              "ClipIndex": 5,
+              "PlayRate": 1.0,
+              "bLoop": true,
+              "StartOffset": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "《千里邀月》经典国风",
+      "BgmRelativePath": "Assets/BGM_QianLiYaoYue.mp3",
+      "Duration": 163.03,
+      "PlaybackRate": 1.0,
+      "bLoop": true,
+      "bPlaying": true,
+      "Tracks": [],
+      "SkeletalTracks": [
+        {
+          "TargetNodeId": 15,
+          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
+          "bEnabled": true,
+          "Sections": [
+            {
+              "StartTime": 0.0,
+              "EndTime": 163.03,
+              "ClipIndex": 6,
+              "PlayRate": 1.0,
+              "bLoop": true,
+              "StartOffset": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "《牵丝戏》经典国风",
+      "BgmRelativePath": "Assets/BGM_QianSiXi.mp3",
+      "Duration": 239.44,
+      "PlaybackRate": 1.0,
+      "bLoop": true,
+      "bPlaying": true,
+      "Tracks": [],
+      "SkeletalTracks": [
+        {
+          "TargetNodeId": 15,
+          "CachedNodeName": "洛天依 · 流光协奏 (演唱会舞台)",
+          "bEnabled": true,
+          "Sections": [
+            {
+              "StartTime": 0.0,
+              "EndTime": 239.44,
+              "ClipIndex": 7,
               "PlayRate": 1.0,
               "bLoop": true,
               "StartOffset": 0.0
