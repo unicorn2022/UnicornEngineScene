@@ -34,6 +34,6 @@ UnicornEngine 测试场景资产仓库，采用 **“单场景独立分支 + mai
 | San Miguel | `SanMiguel/` | McGuire Archive | 约 1000 万三角形开放式庭院场景，适合测试几何管线与 Alpha-Test 植被 | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
 | Lumberyard Bistro (Exterior / Interior) | `Bistro/` | McGuire Archive / NVIDIA ORCA | 室外与室内双场景（约 386 万三角形），适合测试多光源、PBR 与反射 | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
 | Zero-Day | `ZeroDay/` | NVIDIA ORCA (Beeple) | 暗光 + 霓虹灯高自发光场景，适合测试时域降噪稳定性与体积雾 | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
-| Intel Sponza | `IntelSponza/` | Intel Graphics Research | 现代 4K PBR 重制版 Sponza（含窗帘/常春藤/蜡烛/树木扩展包，可选） | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
+| Intel Sponza | `IntelSponza/` | Intel Graphics Research | 现代 4K PBR 重制版 Sponza（已整合 Base + Colorful Curtains glTF 2.0：`IntelSponza.gltf + IntelSponza.bin`，约 574 万三角形，4K BaseColor + 2K Normal/MR） | [百度网盘](https://pan.baidu.com/s/5QEnZMN-PA0GOIv_HuPu2aw) |
 
-> **使用方式**：从百度网盘下载对应压缩包（如 `Bistro.zip`、`SanMiguel.zip`、`ZeroDay.zip`）放入本仓库根目录（即 `Content/Scenes/`）后，直接双击运行 `UnpackLargeScenes.bat`（或 `python tools/manage_large_scenes.py unpack`）即可自动解压（也支持 `--zip-dir <下载目录>`）。若后续对这三个大场景做了任何改动，必须运行 `PackLargeScenes.bat`（或 `python tools/manage_large_scenes.py pack`）自动重新打包并重新上传至网盘。所有 `*.zip` 均已通过 `.gitignore` 忽略，严禁提交到仓库。
+> **使用方式**：从百度网盘下载对应压缩包（如 `Bistro.zip`、`SanMiguel.zip`、`ZeroDay.zip`、`IntelSponza.zip`）放入本仓库根目录（即 `Content/Scenes/`）后，直接双击运行 `UnpackLargeScenes.bat`（或 `python tools/manage_large_scenes.py unpack`）即可自动解压（也支持 `--zip-dir <下载目录>`）。若后续对这四个大场景做了任何改动，必须运行 `PackLargeScenes.bat`（或 `python tools/manage_large_scenes.py pack`）自动重新打包并重新上传至网盘。所有 `*.zip` 均已通过 `.gitignore` 忽略，严禁提交到仓库。

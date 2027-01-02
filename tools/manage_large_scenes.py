@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Manage netdisk-hosted large benchmark scenes (Bistro, SanMiguel, ZeroDay).
+"""Manage netdisk-hosted large benchmark scenes (Bistro, SanMiguel, ZeroDay, IntelSponza).
 
 Subcommands:
   unpack  - Safely extract <SceneName>.zip into Content/Scenes/
@@ -18,7 +18,7 @@ import zipfile
 from dataclasses import dataclass
 from pathlib import Path
 
-LARGE_SCENES: tuple[str, ...] = ("Bistro", "SanMiguel", "ZeroDay")
+LARGE_SCENES: tuple[str, ...] = ("Bistro", "SanMiguel", "ZeroDay", "IntelSponza")
 
 STORED_EXTENSIONS: frozenset[str] = frozenset({
     ".png", ".jpg", ".jpeg", ".webp", ".gif",
@@ -410,7 +410,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_unpack = sub.add_parser("unpack", help="从 <SceneName>.zip 自动解压到场景目录")
-    p_unpack.add_argument("--scene", action="append", help="指定场景名（可多次指定，默认全部三大场景）")
+    p_unpack.add_argument("--scene", action="append", help="指定场景名（可多次指定，默认全部四大场景）")
     p_unpack.add_argument("--scenes-dir", default=default_dir, help="目标场景根目录")
     p_unpack.add_argument("--zip-dir", default=None, help="压缩包所在目录（默认同 --scenes-dir）")
     p_unpack.add_argument("--force", action="store_true", help="覆盖已存在的场景目录")
@@ -418,7 +418,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_unpack.set_defaults(func=cmd_unpack)
 
     p_pack = sub.add_parser("pack", help="检测场景改动并自动重新打包为 <SceneName>.zip")
-    p_pack.add_argument("--scene", action="append", help="指定场景名（可多次指定，默认全部三大场景）")
+    p_pack.add_argument("--scene", action="append", help="指定场景名（可多次指定，默认全部四大场景）")
     p_pack.add_argument("--scenes-dir", default=default_dir, help="源场景根目录")
     p_pack.add_argument("--out-dir", default=None, help="输出压缩包目录（默认同 --scenes-dir）")
     p_pack.add_argument("--force", action="store_true", help="忽略改动检测，强制重新打包")
@@ -427,7 +427,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_pack.set_defaults(func=cmd_pack)
 
     p_status = sub.add_parser("status", help="只读查看大场景目录与 ZIP 压缩包状态")
-    p_status.add_argument("--scene", action="append", help="指定场景名（可多次指定，默认全部三大场景）")
+    p_status.add_argument("--scene", action="append", help="指定场景名（可多次指定，默认全部四大场景）")
     p_status.add_argument("--scenes-dir", default=default_dir, help="场景根目录")
     p_status.add_argument("--zip-dir", default=None, help="压缩包所在目录（默认同 --scenes-dir）")
     p_status.add_argument("--include-cache", action="store_true", help="统计时包含 Cache/ 与 *.uasset")
